@@ -365,3 +365,40 @@ button { font: inherit; cursor: pointer; }
   .story-row, .forecast-card { opacity: 1; transform: none; animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ------------------------------------------- headlines-first layout (Dec 21)
+   Adam: too much scroll to reach the stories. Desktop: globe sticky in a
+   left column, desk tabs + headline stream immediately beside it.
+   Phone/tablet: shorter globe so headlines start right below it. */
+@media (min-width: 1100px) {
+  main {
+    max-width: 1600px; margin: 0 auto; padding: 14px 20px 0;
+    display: grid; gap: 8px 28px; align-items: start;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    grid-template-areas:
+      "globe tabs"
+      "globe content"
+      "toolkit toolkit";
+  }
+  .globe-section {
+    grid-area: globe; max-width: none; margin: 0; padding: 0;
+    position: sticky; top: 14px;
+  }
+  .globe-wrap { height: min(calc(100vh - 190px), 780px); min-height: 460px; }
+  .chips-bar { max-height: 118px; overflow-y: auto; scrollbar-width: thin; }
+  .desk-tabs { grid-area: tabs; max-width: none; margin: 0; padding: 2px 0 0; }
+  .content-grid {
+    grid-area: content; max-width: none; margin: 0; padding: 14px 0 8px;
+    grid-template-columns: minmax(0, 1fr); gap: 30px;
+  }
+  .forecast { position: static; }
+  .toolkit { grid-area: toolkit; max-width: none; margin: 0; padding-left: 0; padding-right: 0; }
+}
+@media (max-width: 1099px) {
+  .globe-wrap { height: 44vh; min-height: 320px; }
+}
+@media (max-width: 640px) {
+  .globe-wrap { height: 36vh; min-height: 270px; }
+  .chips-bar { padding-top: 9px; }
+  .desk-tabs { margin-top: 10px; }
+}
