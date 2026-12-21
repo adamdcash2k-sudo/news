@@ -11,91 +11,96 @@
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+<div class="app">
 
-<header class="masthead">
-  <div class="masthead-inner">
-    <div class="brand">
-      <span class="brand-mark" aria-hidden="true"></span>
-      <div class="brand-text">
-        <h1>KNIGHTMARE <span>GLOBE</span></h1>
-        <p>Live world news &middot; updated hourly</p>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div class="brand-text">
+          <h1>KNIGHTMARE <span>GLOBE</span></h1>
+          <p>Live world news &middot; updated hourly</p>
+        </div>
+      </div>
+      <div class="masthead-meta">
+        <div class="clock" id="clock" title="Coordinated Universal Time">--:--:-- UTC</div>
+        <div class="updated" id="updated">Loading edition&hellip;</div>
       </div>
     </div>
-    <div class="masthead-meta">
-      <div class="clock" id="clock" title="Coordinated Universal Time">--:--:-- UTC</div>
-      <div class="updated" id="updated">Loading edition&hellip;</div>
-    </div>
-  </div>
-  <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
-</header>
+    <div class="ticker" aria-hidden="true"><div class="ticker-track" id="tickerTrack"></div></div>
+  </header>
 
-<main>
-  <!-- Globe hero -->
-  <section class="globe-section" aria-label="Interactive world news globe">
-    <div class="globe-wrap" id="globeWrap">
-      <div id="globe"></div>
-      <div class="globe-hud globe-hud--tl">
-        <span class="hud-label">World activity</span>
-        <span class="hud-value" id="hudCountries">&mdash;</span>
-      </div>
-      <div class="globe-hud globe-hud--tr">
-        <span class="hud-label">Headlines</span>
-        <span class="hud-value" id="hudHeadlines">&mdash;</span>
-      </div>
-      <div class="globe-hint" id="globeHint">Drag to explore &middot; Scroll to zoom &middot; Tap a country to filter</div>
-      <div class="globe-fallback" id="globeFallback" hidden>
-        <p>The 3D globe could not start on this device. The headline stream below is fully live &mdash; use the country chips to filter.</p>
-      </div>
-    </div>
-    <div class="chips-bar">
-      <div class="chips" id="countryChips" role="group" aria-label="Filter by country"></div>
-      <button class="clear-filter" id="clearFilter" hidden>&times; Clear country filter</button>
-    </div>
-  </section>
+  <main class="shell">
 
-  <!-- Desk tabs -->
-  <nav class="desk-tabs" id="deskTabs" aria-label="News desks"></nav>
+    <!-- Side menu: topics, story list, forecast, toolkit.
+         On phone this becomes display:contents and its children
+         re-order around the globe (chips row / globe / stories). -->
+    <aside class="sidebar" aria-label="Topics and headlines">
+      <nav class="topic-menu" id="topicMenu" aria-label="News topics"></nav>
 
-  <div class="content-grid">
-    <!-- Headline stream -->
-    <section class="stream" id="stream" aria-label="Headline stream">
-      <div class="stream-head">
-        <h2 id="streamTitle">The Briefing</h2>
-        <p id="streamSub">60 headlines &middot; 6 desks &middot; zero duplicates</p>
+      <div class="filter-bar" id="filterBar" hidden>
+        <span class="filter-label">Country</span>
+        <strong id="filterName"></strong>
+        <button class="filter-clear" id="filterClear" type="button">&times; Clear</button>
       </div>
-      <div id="streamBody">
-        <div class="loading-rows" aria-hidden="true">
-          <div class="loading-row"></div><div class="loading-row"></div>
-          <div class="loading-row"></div><div class="loading-row"></div>
-          <div class="loading-row"></div>
+
+      <section class="story-panel" aria-label="Headline stream">
+        <div class="story-head">
+          <h2 id="streamTitle">The Briefing</h2>
+          <p id="streamSub">60 headlines &middot; 6 desks &middot; zero duplicates</p>
+        </div>
+        <div class="story-scroll" id="streamBody">
+          <div class="loading-rows" aria-hidden="true">
+            <div class="loading-row"></div><div class="loading-row"></div>
+            <div class="loading-row"></div><div class="loading-row"></div>
+            <div class="loading-row"></div>
+          </div>
+        </div>
+      </section>
+
+      <details class="forecast-box" id="forecastBox">
+        <summary>
+          <span class="forecast-title">7-Day Forecast</span>
+          <span class="forecast-sub">watch threads</span>
+        </summary>
+        <div class="forecast-scroll" id="forecastBody"></div>
+      </details>
+
+      <nav class="toolkit-bar" aria-label="OSINT toolkit">
+        <div class="toolkit-label">OSINT Toolkit</div>
+        <div class="toolkit-links" id="toolkitLinks"></div>
+      </nav>
+    </aside>
+
+    <!-- Globe fills the remaining viewport -->
+    <section class="globe-section" aria-label="Interactive world news globe">
+      <div class="globe-wrap" id="globeWrap">
+        <div id="globe"></div>
+        <div class="globe-hud globe-hud--tl">
+          <span class="hud-label">World activity</span>
+          <span class="hud-value" id="hudCountries">&mdash;</span>
+        </div>
+        <div class="globe-hud globe-hud--tr">
+          <span class="hud-label">Headlines</span>
+          <span class="hud-value" id="hudHeadlines">&mdash;</span>
+        </div>
+        <div class="globe-hint" id="globeHint">Hover a country for its stories &middot; Click to pin &middot; Drag to explore</div>
+        <div class="globe-fallback" id="globeFallback" hidden>
+          <p>The 3D globe could not start on this device. The headline list is fully live &mdash; use the topic menu and country chips to filter.</p>
+        </div>
+
+        <!-- Floating story card: follows the cursor on desktop hover,
+             pins on click, becomes a bottom sheet on phone. -->
+        <div class="story-card" id="storyCard" hidden role="dialog" aria-label="Country headlines"></div>
+
+        <div class="chips-overlay">
+          <div class="chips" id="countryChips" role="group" aria-label="Filter by country"></div>
         </div>
       </div>
     </section>
 
-    <!-- 7-day forecast -->
-    <aside class="forecast" aria-label="7-day forecast watch threads">
-      <div class="forecast-head">
-        <h2>7-Day Forecast</h2>
-        <p>Watch threads clustered from this edition</p>
-      </div>
-      <div id="forecastBody"></div>
-    </aside>
-  </div>
-
-  <!-- OSINT toolkit -->
-  <section class="toolkit" aria-label="OSINT toolkit">
-    <div class="toolkit-head">
-      <h2>OSINT Toolkit</h2>
-      <p>Field instruments &mdash; live trackers and satellite imagery</p>
-    </div>
-    <div class="toolkit-grid" id="toolkitGrid"></div>
-  </section>
-</main>
-
-<footer class="footer">
-  <p><strong>Knightmare Globe</strong> &middot; Headlines link to their publishers. Sources: BBC, The Guardian, Al Jazeera, DW, France 24, NPR, Ars Technica, ScienceDaily, NASA, Beneath the Surface News, Erath Comanche Scanner, The Flash Today.</p>
-  <p class="footer-sub">Edition regenerates every hour via GitHub Actions.</p>
-</footer>
+  </main>
+</div>
 
 <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
