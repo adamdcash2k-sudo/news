@@ -1,0 +1,733 @@
+{
+  "generatedAt": "2026-12-21T22:37:27.261Z",
+  "desks": {
+    "geopolitics": [
+      {
+        "title": "Four people killed in drone attack on Iraq highway",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
+        "country": "Iraq",
+        "countryCode": "368",
+        "publishedAt": "2026-12-21T21:05:29.000Z"
+      },
+      {
+        "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+        "country": "Israel",
+        "countryCode": "376",
+        "publishedAt": "2026-12-21T19:58:49.000Z"
+      },
+      {
+        "title": "Ukrainians in 'tormented city' see life upended by Russian strikes",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cqrkkm5v2038o?at_medium=RSS&at_campaign=rss",
+        "country": "Russia",
+        "countryCode": "643",
+        "publishedAt": "2026-12-21T18:35:49.000Z"
+      },
+      {
+        "title": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+        "country": "DR Congo",
+        "countryCode": "180",
+        "publishedAt": "2026-12-21T05:29:11.000Z"
+      },
+      {
+        "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+        "source": "DW",
+        "url": "https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-world-4025-rdf",
+        "country": "Germany",
+        "countryCode": "276",
+        "publishedAt": "2026-12-18T17:33:00.000Z"
+      },
+      {
+        "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T22:31:20.000Z"
+      },
+      {
+        "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+        "country": "United Kingdom",
+        "countryCode": "826",
+        "publishedAt": "2026-12-21T22:27:16.000Z"
+      },
+      {
+        "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T22:07:32.000Z"
+      },
+      {
+        "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+        "country": "United Kingdom",
+        "countryCode": "826",
+        "publishedAt": "2026-12-21T21:56:46.000Z"
+      },
+      {
+        "title": "Famine threatens South Sudan as millions face worsening hunger",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+        "country": "Sudan",
+        "countryCode": "729",
+        "publishedAt": "2026-12-21T21:41:29.000Z"
+      }
+    ],
+    "us": [
+      {
+        "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T21:34:35.000Z"
+      },
+      {
+        "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T21:27:51.000Z"
+      },
+      {
+        "title": "Man who killed 10 at Buffalo grocery store convicted of racial hate crimes",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T20:50:56.000Z"
+      },
+      {
+        "title": "The lawsuits are starting. When could we see more Epstein files?",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T20:23:58.000Z"
+      },
+      {
+        "title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T20:01:44.000Z"
+      },
+      {
+        "title": "U.S. Soccer names Roberto Martínez as head coach of the men's national team",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/21/nx-s1-6087174/usmnt-coach-roberto-martinez-us-soccer",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T14:02:39.000Z"
+      },
+      {
+        "title": "GOP-led Congress tackles its last priorities. And, Israel's protests turn violent",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+        "country": "Israel",
+        "countryCode": "376",
+        "publishedAt": "2026-12-21T12:10:21.000Z"
+      },
+      {
+        "title": "Trump calls Taiwan chips 'made in China,' raising U.S. policy questions",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/21/g-s1-160660/trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-questions",
+        "country": "Taiwan",
+        "countryCode": "158",
+        "publishedAt": "2026-12-21T12:00:25.000Z"
+      },
+      {
+        "title": "Hundreds of thousands lose power in Pacific north-west amid heavy rain and snow",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/us-news/2026/dec/21/seattle-snow-rain-storm-power-outages",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T18:48:58.000Z"
+      },
+      {
+        "title": "The moon, the sun and a Santa fun run: photos of the day – Monday",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/news/gallery/2026/dec/21/the-moon-the-sun-and-a-santa-fun-run-photos-of-the-day-monday",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T18:45:36.000Z"
+      }
+    ],
+    "world": [
+      {
+        "title": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+        "country": "Australia",
+        "countryCode": "036",
+        "publishedAt": "2026-12-21T21:41:01.000Z"
+      },
+      {
+        "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+        "country": "Venezuela",
+        "countryCode": "862",
+        "publishedAt": "2026-12-21T21:37:11.000Z"
+      },
+      {
+        "title": "Israel orders Palestinians near Jerusalem to demolish their own homes",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/israel-orders-palestinians-near-jerusalem-to-demolish-their-own-homes?traffic_source=rss",
+        "country": "Israel",
+        "countryCode": "376",
+        "publishedAt": "2026-12-21T21:21:22.000Z"
+      },
+      {
+        "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
+        "country": "Spain",
+        "countryCode": "724",
+        "publishedAt": "2026-12-21T20:27:31.000Z"
+      },
+      {
+        "title": "US issues travel restrictions on four members of UK-based Palestine Action",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T20:00:50.000Z"
+      },
+      {
+        "title": "Joanne Young called ‘hero of our times’ as ex-husband jailed for drugging and raping her",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/society/2026/dec/21/philip-young-jailed-drug-rape-joanne-young",
+        "country": "France",
+        "countryCode": "250",
+        "publishedAt": "2026-12-21T19:13:25.000Z"
+      },
+      {
+        "title": "Two polar bears killed in Iceland after rare sighting in country",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
+        "country": "Iceland",
+        "countryCode": "352",
+        "publishedAt": "2026-12-21T18:58:37.000Z"
+      },
+      {
+        "title": "Manchester City owners received £120m in taxpayer-funded property loans",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/uk-news/2026/dec/21/manchester-city-owners-received-110m-in-taxpayer-funded-property-loans",
+        "country": "United Kingdom",
+        "countryCode": "826",
+        "publishedAt": "2026-12-21T18:00:41.000Z"
+      },
+      {
+        "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss",
+        "country": "Greece",
+        "countryCode": "300",
+        "publishedAt": "2026-12-21T17:59:27.000Z"
+      },
+      {
+        "title": "Greenland's PM says plan made in case he was seized by US",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c6reed4zxn88o?at_medium=RSS&at_campaign=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T16:47:35.000Z"
+      }
+    ],
+    "tech": [
+      {
+        "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T22:11:56.000Z"
+      },
+      {
+        "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T21:44:38.000Z"
+      },
+      {
+        "title": "Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T21:31:05.000Z"
+      },
+      {
+        "title": "When AI can outthink us, what still makes humans special?",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T21:08:03.000Z"
+      },
+      {
+        "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T20:46:23.000Z"
+      },
+      {
+        "title": "How ‘first of a kind’ UK factory is leading the way on flexible semiconductors",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/business/2026/dec/21/pragmatic-semiconductor-flexible-chips-durham-tech-wearables",
+        "country": "United Kingdom",
+        "countryCode": "826",
+        "publishedAt": "2026-12-21T07:00:27.000Z"
+      },
+      {
+        "title": "Stage Tour review – Guitar Hero revival hits a bum note",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/games/2026/dec/20/stage-tour-rhythm-game-redoctane-review",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-20T14:00:08.000Z"
+      },
+      {
+        "title": "‘Bazooka’? ‘melon’? It doesn’t matter what it is, a family safe word could protect you from AI scams",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/money/2026/dec/20/family-safe-word-protect-yourself-from-ai-voice-scams",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-20T07:00:03.000Z"
+      },
+      {
+        "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-19T23:05:29.000Z"
+      },
+      {
+        "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-18T19:37:05.000Z"
+      }
+    ],
+    "science": [
+      {
+        "title": "NASA Awards Contracts to Expand Moon Base Development",
+        "source": "NASA",
+        "url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T22:06:50.000Z"
+      },
+      {
+        "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+        "source": "NASA",
+        "url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T20:28:21.000Z"
+      },
+      {
+        "title": "2026: The Year of Extraordinary Science – Let’s Take a Look Back",
+        "source": "NASA",
+        "url": "https://science.nasa.gov/directorates/smd/2026-the-year-of-extraordinary-science/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T20:25:40.000Z"
+      },
+      {
+        "title": "Did you solve it? A right box of crackers",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/21/did-you-solve-it-a-right-box-of-crackers",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T16:52:34.000Z"
+      },
+      {
+        "title": "How to spot the peak of the Ursid meteor shower this week",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/weather/articles/c6742x7npkywo?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T15:00:51.000Z"
+      },
+      {
+        "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+        "source": "NASA",
+        "url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T15:00:28.000Z"
+      },
+      {
+        "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T12:47:35.000Z"
+      },
+      {
+        "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261219225145.htm",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T11:10:21.000Z"
+      },
+      {
+        "title": "Darwin’s ‘tree of life’ sketch evolves into a garden at Cambridge college",
+        "source": "The Guardian",
+        "url": "https://www.theguardian.com/science/2026/dec/21/darwin-tree-of-life-sketch-evolves-garden-cambridge-college",
+        "country": "United Kingdom",
+        "countryCode": "826",
+        "publishedAt": "2026-12-21T11:00:34.000Z"
+      },
+      {
+        "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220024128.htm",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-21T10:18:40.000Z"
+      }
+    ],
+    "local": [
+      {
+        "title": "Who says lap dogs have to be little? Meet Alabama, an oversized bundle of sweetness who thinks he's the perfect size for snuggles!",
+        "source": "Beneath the Surface News",
+        "url": "https://www.beneaththesurfacenews.com/post/who-says-lap-dogs-have-to-be-little-meet-alabama-an-oversized-bundle-of-sweetness-who-thinks-he-s",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T16:04:43.000Z"
+      },
+      {
+        "title": "Is President Trump really a Russian asset?",
+        "source": "The Flash Today",
+        "url": "https://theflashtoday.com/2026/12/20/is-president-trump-really-a-russian-asset/",
+        "country": "Russia",
+        "countryCode": "643",
+        "publishedAt": "2026-12-21T04:30:29.000Z"
+      },
+      {
+        "title": "A two-vehicle crash was reported at US 281 North and FM 3025, blocking the south — Erath County",
+        "source": "Erath Comanche Scanner",
+        "url": "https://erathcomanchescanner.com/incidents/448",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-21T00:48:00.000Z"
+      },
+      {
+        "title": "Two vehicles were involved in an accident in the 2,500 block of SH 6 — Erath County",
+        "source": "Erath Comanche Scanner",
+        "url": "https://erathcomanchescanner.com/incidents/447",
+        "country": "Ireland",
+        "countryCode": "372",
+        "publishedAt": "2026-12-20T19:13:00.000Z"
+      },
+      {
+        "title": "Six Tarleton State Football Players named to AP’s FCS All-American Team",
+        "source": "The Flash Today",
+        "url": "https://theflashtoday.com/2026/12/19/six-tarleton-state-football-players-named-to-aps-fcs-all-american-team/",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-20T04:36:01.000Z"
+      },
+      {
+        "title": "Erath County responders reported a vehicle rollover in the 8,000 block of FM 230 — Erath County",
+        "source": "Erath Comanche Scanner",
+        "url": "https://erathcomanchescanner.com/incidents/444",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-19T21:23:00.000Z"
+      },
+      {
+        "title": "One Night. Endless ways to celebrate. Ring in the New Year your way at Newton’s Saddlerack!",
+        "source": "Beneath the Surface News",
+        "url": "https://www.beneaththesurfacenews.com/post/one-night-endless-ways-to-celebrate-ring-in-the-new-year-your-way-at-newton-s-saddlerack",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-19T19:24:24.000Z"
+      },
+      {
+        "title": "Tarleton winter break guide: Campus hours, closures and what to know.",
+        "source": "Beneath the Surface News",
+        "url": "https://www.beneaththesurfacenews.com/post/tarleton-winter-break-guide-campus-hours-closures-and-what-to-know",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-19T15:47:23.000Z"
+      },
+      {
+        "title": "De Leon Fire Department was paged to the intersection of Reynosa and Weatherford — De Leon",
+        "source": "Erath Comanche Scanner",
+        "url": "https://erathcomanchescanner.com/incidents/443",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-19T13:18:00.000Z"
+      },
+      {
+        "title": "Tarleton State students bring smiles with custom playhouse for Foster’s Home for Children.",
+        "source": "Beneath the Surface News",
+        "url": "https://www.beneaththesurfacenews.com/post/tarleton-state-students-bring-smiles-with-custom-playhouse-for-foster-s-home-for-children",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-18T18:38:37.000Z"
+      }
+    ]
+  },
+  "countries": [
+    {
+      "code": "840",
+      "name": "United States",
+      "lat": 39.8,
+      "lng": -98.6,
+      "count": 21
+    },
+    {
+      "code": "826",
+      "name": "United Kingdom",
+      "lat": 54,
+      "lng": -2.5,
+      "count": 5
+    },
+    {
+      "code": "376",
+      "name": "Israel",
+      "lat": 31,
+      "lng": 34.9,
+      "count": 3
+    },
+    {
+      "code": "643",
+      "name": "Russia",
+      "lat": 61.5,
+      "lng": 105.3,
+      "count": 2
+    },
+    {
+      "code": "368",
+      "name": "Iraq",
+      "lat": 33.2,
+      "lng": 43.7,
+      "count": 1
+    },
+    {
+      "code": "180",
+      "name": "DR Congo",
+      "lat": -2.9,
+      "lng": 23.7,
+      "count": 1
+    },
+    {
+      "code": "276",
+      "name": "Germany",
+      "lat": 51.1,
+      "lng": 10.4,
+      "count": 1
+    },
+    {
+      "code": "729",
+      "name": "Sudan",
+      "lat": 12.9,
+      "lng": 30.2,
+      "count": 1
+    },
+    {
+      "code": "158",
+      "name": "Taiwan",
+      "lat": 23.7,
+      "lng": 121,
+      "count": 1
+    },
+    {
+      "code": "036",
+      "name": "Australia",
+      "lat": -25.3,
+      "lng": 133.8,
+      "count": 1
+    },
+    {
+      "code": "862",
+      "name": "Venezuela",
+      "lat": 7.1,
+      "lng": -66.2,
+      "count": 1
+    },
+    {
+      "code": "724",
+      "name": "Spain",
+      "lat": 40.2,
+      "lng": -3.6,
+      "count": 1
+    },
+    {
+      "code": "250",
+      "name": "France",
+      "lat": 46.6,
+      "lng": 2.5,
+      "count": 1
+    },
+    {
+      "code": "352",
+      "name": "Iceland",
+      "lat": 65,
+      "lng": -18.6,
+      "count": 1
+    },
+    {
+      "code": "300",
+      "name": "Greece",
+      "lat": 39.1,
+      "lng": 21.8,
+      "count": 1
+    },
+    {
+      "code": "372",
+      "name": "Ireland",
+      "lat": 53.4,
+      "lng": -8.2,
+      "count": 1
+    }
+  ],
+  "forecast": [
+    {
+      "desk": "geopolitics",
+      "threads": [
+        {
+          "topic": "Ukraine",
+          "count": 5,
+          "note": "5 stories in the current Geopolitics pool mention Ukraine. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "Russia",
+          "count": 3,
+          "note": "3 stories in the current Geopolitics pool mention Russia. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "Israel",
+          "count": 3,
+          "note": "3 stories in the current Geopolitics pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
+        }
+      ]
+    },
+    {
+      "desk": "us",
+      "threads": [
+        {
+          "topic": "United States",
+          "count": 29,
+          "note": "29 stories in the current U.S. pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "Congress",
+          "count": 10,
+          "note": "10 stories in the current U.S. pool mention Congress. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "China",
+          "count": 7,
+          "note": "7 stories in the current U.S. pool mention China. Watch for follow-up reporting and official statements over the next 7 days."
+        }
+      ]
+    },
+    {
+      "desk": "world",
+      "threads": [
+        {
+          "topic": "United States",
+          "count": 33,
+          "note": "33 stories in the current World pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "China",
+          "count": 14,
+          "note": "14 stories in the current World pool mention China. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "Israel",
+          "count": 13,
+          "note": "13 stories in the current World pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
+        }
+      ]
+    },
+    {
+      "desk": "tech",
+      "threads": [
+        {
+          "topic": "AI",
+          "count": 24,
+          "note": "24 stories in the current Technology pool mention AI. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "United States",
+          "count": 17,
+          "note": "17 stories in the current Technology pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "China",
+          "count": 8,
+          "note": "8 stories in the current Technology pool mention China. Watch for follow-up reporting and official statements over the next 7 days."
+        }
+      ]
+    },
+    {
+      "desk": "science",
+      "threads": [
+        {
+          "topic": "United States",
+          "count": 23,
+          "note": "23 stories in the current Science pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "space",
+          "count": 21,
+          "note": "21 stories in the current Science pool mention space. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "United Kingdom",
+          "count": 14,
+          "note": "14 stories in the current Science pool mention United Kingdom. Watch for follow-up reporting and official statements over the next 7 days."
+        }
+      ]
+    },
+    {
+      "desk": "local",
+      "threads": [
+        {
+          "topic": "Stephenville",
+          "count": 36,
+          "note": "36 stories in the current Local pool mention Stephenville. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "Erath",
+          "count": 35,
+          "note": "35 stories in the current Local pool mention Erath. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "United States",
+          "count": 28,
+          "note": "28 stories in the current Local pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+        }
+      ]
+    }
+  ]
+}
