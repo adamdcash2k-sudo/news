@@ -2,8 +2,8 @@ name: Update news edition
 
 on:
   schedule:
-    # Every hour, on the hour (UTC)
-    - cron: "0 * * * *"
+    # Every hour at :17 (UTC)
+    - cron: "17 * * * *"
   workflow_dispatch:
 
 permissions:
