@@ -1,7 +1,15 @@
 {
-  "generatedAt": "2026-12-24T23:34:12.297Z",
+  "generatedAt": "2026-12-25T06:21:48.897Z",
   "desks": {
     "geopolitics": [
+      {
+        "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+        "country": "Iran",
+        "countryCode": "364",
+        "publishedAt": "2026-12-25T00:00:00.000Z"
+      },
       {
         "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
         "source": "BBC News",
@@ -19,71 +27,71 @@
         "publishedAt": "2026-12-24T17:01:11.000Z"
       },
       {
-        "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+        "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+        "country": "United Arab Emirates",
+        "countryCode": "784",
+        "publishedAt": "2026-12-25T05:55:39.000Z"
+      },
+      {
+        "title": "A Ukrainian soldier prays for peace on Christmas",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-ukrainian-soldier-truce?traffic_source=rss",
+        "country": "Ukraine",
+        "countryCode": "804",
+        "publishedAt": "2026-12-25T05:47:58.000Z"
+      },
+      {
+        "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+        "country": "Sudan",
+        "countryCode": "729",
+        "publishedAt": "2026-12-25T05:28:55.000Z"
+      },
+      {
+        "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
         "source": "BBC News",
         "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
         "country": "United States",
         "countryCode": "840",
-        "publishedAt": "2026-12-24T23:14:29.000Z"
+        "publishedAt": "2026-12-25T01:21:15.000Z"
       },
       {
-        "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
+        "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-24T22:55:49.000Z"
+        "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+        "country": "Bangladesh",
+        "countryCode": "050",
+        "publishedAt": "2026-12-25T00:22:28.000Z"
       },
       {
-        "title": "What’s behind the $1 trillion US holiday shopping spree?",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-24T22:08:21.000Z"
-      },
-      {
-        "title": "The UN’s blue helmets: Who risks their lives to keep the peace?",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/the-uns-blue-helmets-who-risks-their-lives-to-keep-the-peace?traffic_source=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-24T21:29:16.000Z"
-      },
-      {
-        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "title": "Australian mainland set for first white Christmas in 20 years",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-24T20:54:43.000Z"
+        "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+        "country": "United Kingdom",
+        "countryCode": "826",
+        "publishedAt": "2026-12-24T23:45:25.000Z"
       },
       {
-        "title": "Jerusalem Daily: Palestinians mark a muted Christmas Eve",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/jerusalem-daily-palestinians-mark-a-muted-christmas-eve?traffic_source=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-24T20:30:39.000Z"
-      },
-      {
-        "title": "Could temporary ceasefires lead to lasting peace in Ukraine?",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/inside-story/2026/12/24/could-temporary-ceasefires-lead-to-lasting-peace-in-ukraine?traffic_source=rss",
-        "country": "Ukraine",
-        "countryCode": "804",
-        "publishedAt": "2026-12-24T20:19:29.000Z"
-      },
-      {
-        "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+        "title": "Trump says weighing whether Cuba military action necessary",
         "source": "France 24",
-        "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
-        "country": "France",
-        "countryCode": "250",
-        "publishedAt": "2026-12-24T18:59:47.000Z"
+        "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary",
+        "country": "Cuba",
+        "countryCode": "192",
+        "publishedAt": "2026-12-24T21:29:40.000Z"
       }
     ],
     "us": [
+      {
+        "title": "California encourages Colorado River states to follow its lead",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/25/nx-s1-6081527/california-says-it-can-help-colorado-river-crisis",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-25T05:01:00.000Z"
+      },
       {
         "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
         "source": "NPR",
@@ -91,6 +99,14 @@
         "country": "United States",
         "countryCode": "840",
         "publishedAt": "2026-12-24T19:39:49.000Z"
+      },
+      {
+        "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+        "source": "NPR",
+        "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+        "country": "Russia",
+        "countryCode": "643",
+        "publishedAt": "2026-12-24T14:40:34.000Z"
       },
       {
         "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
@@ -133,78 +149,86 @@
         "publishedAt": "2026-12-24T10:00:00.000Z"
       },
       {
-        "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-24T10:00:00.000Z"
-      },
-      {
-        "title": "Why talk of US military action against Cuba is growing",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-24T19:30:36.000Z"
-      },
-      {
-        "title": "USA-made 'Brie'?: European producers slam US law targeting flagship food names",
-        "source": "France 24",
-        "url": "https://www.france24.com/en/europe/20261224-usa-made-brie-european-producers-slam-us-law-targeting-flagship-food-names",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-24T17:03:38.000Z"
-      },
-      {
-        "title": "Can India challenge China’s manufacturing dominance?",
+        "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+        "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
         "country": "China",
         "countryCode": "156",
-        "publishedAt": "2026-12-24T17:00:00.000Z"
+        "publishedAt": "2026-12-25T04:52:42.000Z"
+      },
+      {
+        "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-25T04:16:29.000Z"
       }
     ],
     "world": [
       {
-        "title": "Al Jazeera reporter shares Christmas Eve in her hometown Bethlehem",
+        "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_inside-bethlehem-on-christmas-eve-with-nida-ibrahim-241226?traffic_source=rss",
-        "country": "Palestine",
-        "countryCode": "275",
-        "publishedAt": "2026-12-24T19:52:23.000Z"
-      },
-      {
-        "title": "Explosions rock former Kataib Hezbollah stronghold in Iraq",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
-        "country": "Lebanon",
-        "countryCode": "422",
-        "publishedAt": "2026-12-24T19:36:19.000Z"
-      },
-      {
-        "title": "UFO transparency or political distraction? Critics doubt Trump’s disclosure",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/24/ufo-transparency-or-political-distraction-critics-doubt-trumps-disclosure?traffic_source=rss",
+        "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-24T19:17:56.000Z"
+        "publishedAt": "2026-12-25T04:58:44.000Z"
       },
       {
-        "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
+        "title": "Eisenkot talks with top US Democrats, seeks ‘broad’ support for Israel",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss",
-        "country": "Lebanon",
-        "countryCode": "422",
-        "publishedAt": "2026-12-24T18:38:02.000Z"
+        "url": "https://www.aljazeera.com/news/2026/12/25/eisenkot-talks-with-top-us-democrats-seeks-broad-support-for-israel?traffic_source=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-25T03:07:41.000Z"
       },
       {
-        "title": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+        "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+        "country": "Israel",
+        "countryCode": "376",
+        "publishedAt": "2026-12-25T02:37:00.000Z"
+      },
+      {
+        "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-25T02:30:55.000Z"
+      },
+      {
+        "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-24T17:33:06.000Z"
+        "publishedAt": "2026-12-24T22:55:49.000Z"
+      },
+      {
+        "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-24T20:54:43.000Z"
+      },
+      {
+        "title": "France to get accelerated access to pancreatic cancer treatment Rasonque",
+        "source": "France 24",
+        "url": "https://www.france24.com/en/health/20261224-france-accelerated-access-to-pancreatic-cancer-treatment-rasonque",
+        "country": "France",
+        "countryCode": "250",
+        "publishedAt": "2026-12-24T18:59:47.000Z"
+      },
+      {
+        "title": "Belgium's king uses Christmas message to call for end to political crisis",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+        "country": "Belgium",
+        "countryCode": "056",
+        "publishedAt": "2026-12-24T16:58:08.000Z"
       },
       {
         "title": "Sale of Meta smart glasses banned in Netherlands",
@@ -215,36 +239,12 @@
         "publishedAt": "2026-12-24T16:40:54.000Z"
       },
       {
-        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+        "title": "How to navigate hot-button debates during the Christmas holidays",
+        "source": "France 24",
+        "url": "https://www.france24.com/en/video/20261224-how-to-navigate-hot-button-debates-during-the-christmas-holidays",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-24T14:22:48.000Z"
-      },
-      {
-        "title": "India and Pakistan close 2026 with old rows, new accusations",
-        "source": "DW",
-        "url": "https://www.dw.com/en/india-and-pakistan-close-2026-with-old-rows-new-accusations/a-80292177?maca=en-rss-en-world-4025-rdf",
-        "country": "India",
-        "countryCode": "356",
-        "publishedAt": "2026-12-24T12:56:00.000Z"
-      },
-      {
-        "title": "Why Japan's LGBTQ+ campaigners see resistance as progress",
-        "source": "DW",
-        "url": "https://www.dw.com/en/why-japan-s-lgbtq-campaigners-see-resistance-as-progress/a-80292315?maca=en-rss-en-world-4025-rdf",
-        "country": "Japan",
-        "countryCode": "392",
-        "publishedAt": "2026-12-24T12:55:00.000Z"
-      },
-      {
-        "title": "Why are Iran's top universities slipping in the rankings?",
-        "source": "DW",
-        "url": "https://www.dw.com/en/why-are-iran-s-top-universities-slipping-in-the-rankings/a-80270011?maca=en-rss-en-world-4025-rdf",
-        "country": "Iran",
-        "countryCode": "364",
-        "publishedAt": "2026-12-24T12:47:00.000Z"
+        "publishedAt": "2026-12-24T15:53:37.000Z"
       }
     ],
     "tech": [
@@ -363,12 +363,12 @@
         "publishedAt": "2026-12-24T17:40:53.000Z"
       },
       {
-        "title": "Christmas supermoon shines in festive skies",
+        "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cm5yy5k5ld4do?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-24T11:39:33.000Z"
+        "publishedAt": "2026-12-24T14:22:48.000Z"
       },
       {
         "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
@@ -413,6 +413,30 @@
     ],
     "local": [
       {
+        "title": "A report came in about a suspected drunk driver who had driven into someone’s ya — Erath County",
+        "source": "Erath Comanche Scanner",
+        "url": "https://erathcomanchescanner.com/incidents/464",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-25T04:06:00.000Z"
+      },
+      {
+        "title": "Traffic accident — Stephenville",
+        "source": "Erath Comanche Scanner",
+        "url": "https://erathcomanchescanner.com/incidents/463",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-25T03:10:00.000Z"
+      },
+      {
+        "title": "Traffic accident — Erath & Comanche Counties",
+        "source": "Erath Comanche Scanner",
+        "url": "https://erathcomanchescanner.com/incidents/462",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-24T23:52:24.000Z"
+      },
+      {
         "title": "Tarleton State Women’s Basketball’s Medford named UAC Newcomer of the Week",
         "source": "The Flash Today",
         "url": "https://theflashtoday.com/2026/12/23/tarleton-state-womens-basketballs-medford-named-uac-newcomer-of-the-week/",
@@ -429,36 +453,12 @@
         "publishedAt": "2026-12-23T19:57:00.000Z"
       },
       {
-        "title": "A two-vehicle side-impact collision was reported in the 2100 block of West Washi — Stephenville",
-        "source": "Erath Comanche Scanner",
-        "url": "https://erathcomanchescanner.com/incidents/459",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-23T15:44:00.000Z"
-      },
-      {
         "title": "Straight from Santa’s wish list! Soft, buttery cookies coated in powdered sugar and holiday cheer.",
         "source": "Beneath the Surface News",
         "url": "https://www.beneaththesurfacenews.com/post/straight-from-santa-s-wish-list-soft-buttery-cookies-coated-in-powdered-sugar-and-holiday-cheer",
         "country": "United States",
         "countryCode": "840",
         "publishedAt": "2026-12-23T13:12:08.000Z"
-      },
-      {
-        "title": "Structure fire — Stephenville",
-        "source": "Erath Comanche Scanner",
-        "url": "https://erathcomanchescanner.com/incidents/458",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-23T12:07:00.000Z"
-      },
-      {
-        "title": "Structure fire — Erath County",
-        "source": "Erath Comanche Scanner",
-        "url": "https://erathcomanchescanner.com/incidents/457",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-23T11:44:00.000Z"
       },
       {
         "title": "NORAD prepares for its annual mission to track Santa on Christmas Eve.",
@@ -500,7 +500,7 @@
       "name": "United States",
       "lat": 39.8,
       "lng": -98.6,
-      "count": 20
+      "count": 19
     },
     {
       "code": "804",
@@ -510,24 +510,52 @@
       "count": 3
     },
     {
-      "code": "422",
-      "name": "Lebanon",
-      "lat": 33.9,
-      "lng": 35.9,
-      "count": 2
-    },
-    {
       "code": "643",
       "name": "Russia",
       "lat": 61.5,
       "lng": 105.3,
+      "count": 2
+    },
+    {
+      "code": "364",
+      "name": "Iran",
+      "lat": 32.4,
+      "lng": 53.7,
       "count": 1
     },
     {
-      "code": "250",
-      "name": "France",
-      "lat": 46.6,
-      "lng": 2.5,
+      "code": "784",
+      "name": "United Arab Emirates",
+      "lat": 24.2,
+      "lng": 54.3,
+      "count": 1
+    },
+    {
+      "code": "729",
+      "name": "Sudan",
+      "lat": 12.9,
+      "lng": 30.2,
+      "count": 1
+    },
+    {
+      "code": "050",
+      "name": "Bangladesh",
+      "lat": 23.7,
+      "lng": 90.4,
+      "count": 1
+    },
+    {
+      "code": "826",
+      "name": "United Kingdom",
+      "lat": 54,
+      "lng": -2.5,
+      "count": 1
+    },
+    {
+      "code": "192",
+      "name": "Cuba",
+      "lat": 21.5,
+      "lng": -78.7,
       "count": 1
     },
     {
@@ -552,10 +580,24 @@
       "count": 1
     },
     {
-      "code": "275",
-      "name": "Palestine",
-      "lat": 31.9,
-      "lng": 35.2,
+      "code": "376",
+      "name": "Israel",
+      "lat": 31,
+      "lng": 34.9,
+      "count": 1
+    },
+    {
+      "code": "250",
+      "name": "France",
+      "lat": 46.6,
+      "lng": 2.5,
+      "count": 1
+    },
+    {
+      "code": "056",
+      "name": "Belgium",
+      "lat": 50.5,
+      "lng": 4.5,
       "count": 1
     },
     {
@@ -563,27 +605,6 @@
       "name": "Netherlands",
       "lat": 52.2,
       "lng": 5.3,
-      "count": 1
-    },
-    {
-      "code": "356",
-      "name": "India",
-      "lat": 21.1,
-      "lng": 78.4,
-      "count": 1
-    },
-    {
-      "code": "392",
-      "name": "Japan",
-      "lat": 36.2,
-      "lng": 138.3,
-      "count": 1
-    },
-    {
-      "code": "364",
-      "name": "Iran",
-      "lat": 32.4,
-      "lng": 53.7,
       "count": 1
     },
     {
@@ -629,9 +650,9 @@
           "note": "4 stories in the current U.S. pool mention Russia. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
-          "topic": "ceasefire",
+          "topic": "United States",
           "count": 2,
-          "note": "2 stories in the current U.S. pool mention ceasefire. Watch for follow-up reporting and official statements over the next 7 days."
+          "note": "2 stories in the current U.S. pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -639,19 +660,19 @@
       "desk": "world",
       "threads": [
         {
-          "topic": "Ukraine",
-          "count": 18,
-          "note": "18 stories in the current World pool mention Ukraine. Watch for follow-up reporting and official statements over the next 7 days."
+          "topic": "United States",
+          "count": 21,
+          "note": "21 stories in the current World pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
-          "topic": "United States",
-          "count": 16,
-          "note": "16 stories in the current World pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+          "topic": "Ukraine",
+          "count": 17,
+          "note": "17 stories in the current World pool mention Ukraine. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "Russia",
-          "count": 13,
-          "note": "13 stories in the current World pool mention Russia. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 14,
+          "note": "14 stories in the current World pool mention Russia. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -679,19 +700,19 @@
       "desk": "science",
       "threads": [
         {
-          "topic": "space",
-          "count": 14,
-          "note": "14 stories in the current Science pool mention space. Watch for follow-up reporting and official statements over the next 7 days."
-        },
-        {
           "topic": "United States",
           "count": 13,
           "note": "13 stories in the current Science pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
-          "topic": "Moon",
+          "topic": "space",
+          "count": 13,
+          "note": "13 stories in the current Science pool mention space. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "telescope",
           "count": 7,
-          "note": "7 stories in the current Science pool mention Moon. Watch for follow-up reporting and official statements over the next 7 days."
+          "note": "7 stories in the current Science pool mention telescope. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -700,8 +721,8 @@
       "threads": [
         {
           "topic": "Stephenville",
-          "count": 40,
-          "note": "40 stories in the current Local pool mention Stephenville. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 42,
+          "note": "42 stories in the current Local pool mention Stephenville. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "Erath",
