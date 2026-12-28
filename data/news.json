@@ -1,46 +1,22 @@
 {
-  "generatedAt": "2026-12-27T22:57:06.036Z",
+  "generatedAt": "2026-12-28T02:54:51.956Z",
   "desks": {
     "geopolitics": [
       {
-        "title": "Trump says he will not sign bill tightening AI chip export restrictions",
+        "title": "US lawmakers warn against military action in Cuba as fears of attack grow",
         "source": "France 24",
-        "url": "https://www.france24.com/en/technology/20261227-trump-bill-ai-chip-export-restrictions",
-        "country": "China",
-        "countryCode": "156",
-        "publishedAt": "2026-12-27T22:38:00.000Z"
-      },
-      {
-        "title": "Russian strikes kill at least 12 in Ukraine as neighbouring countries report airspace incursions",
-        "source": "France 24",
-        "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions",
-        "country": "Russia",
-        "countryCode": "643",
-        "publishedAt": "2026-12-27T21:11:34.000Z"
-      },
-      {
-        "title": "Hezbollah holds funeral for commander killed in Israeli strike",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss",
-        "country": "Israel",
-        "countryCode": "376",
-        "publishedAt": "2026-12-27T16:17:30.000Z"
-      },
-      {
-        "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
-        "country": "Iran",
-        "countryCode": "364",
-        "publishedAt": "2026-12-27T15:06:02.000Z"
-      },
-      {
-        "title": "US warship spotted off Cuba, Cuban president promises he will not surrender",
-        "source": "France 24",
-        "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender",
+        "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action",
         "country": "United States",
         "countryCode": "840",
-        "publishedAt": "2026-12-27T13:15:52.000Z"
+        "publishedAt": "2026-12-28T00:31:23.000Z"
+      },
+      {
+        "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+        "country": "Israel",
+        "countryCode": "376",
+        "publishedAt": "2026-12-27T17:51:10.000Z"
       },
       {
         "title": "At least 21 killed in stadium crush before French rapper's Cameroon concert",
@@ -51,20 +27,52 @@
         "publishedAt": "2026-12-27T10:08:35.000Z"
       },
       {
-        "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-        "country": "Finland",
-        "countryCode": "246",
-        "publishedAt": "2026-12-26T16:48:08.000Z"
+        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+        "country": "Singapore",
+        "countryCode": "702",
+        "publishedAt": "2026-12-28T02:47:31.000Z"
       },
       {
-        "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
-        "country": "Niger",
-        "countryCode": "562",
-        "publishedAt": "2026-12-26T15:19:58.000Z"
+        "title": "Three explosions in Beirut’s southern suburbs",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/three-explosions-in-beiruts-southern-suburbs?traffic_source=rss",
+        "country": "Lebanon",
+        "countryCode": "422",
+        "publishedAt": "2026-12-28T02:16:37.000Z"
+      },
+      {
+        "title": "China’s economy is entering 2027 burdened by consumers who won’t spend",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/economy/2026/12/28/chinas-economy-is-entering-2027-burdened-by-consumers-who-wont-spend?traffic_source=rss",
+        "country": "China",
+        "countryCode": "156",
+        "publishedAt": "2026-12-28T02:04:35.000Z"
+      },
+      {
+        "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss",
+        "country": "Malaysia",
+        "countryCode": "458",
+        "publishedAt": "2026-12-28T00:52:59.000Z"
+      },
+      {
+        "title": "Serbia’s Saicic set to win presidential vote",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss",
+        "country": "Serbia",
+        "countryCode": "688",
+        "publishedAt": "2026-12-28T00:37:14.000Z"
+      },
+      {
+        "title": "Ousted Bangladesh PM Sheikh Hasina plans return from exile despite death sentence",
+        "source": "France 24",
+        "url": "https://www.france24.com/en/asia-pacific/20261227-bangladesh-sheikh-hasina-return-exile-death-sentence",
+        "country": "Bangladesh",
+        "countryCode": "050",
+        "publishedAt": "2026-12-27T23:43:00.000Z"
       },
       {
         "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
@@ -73,14 +81,6 @@
         "country": null,
         "countryCode": null,
         "publishedAt": "2026-12-27T22:37:54.000Z"
-      },
-      {
-        "title": "Serbia's student-led movement declares victory in presidential election",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-        "country": "Serbia",
-        "countryCode": "688",
-        "publishedAt": "2026-12-27T21:08:48.000Z"
       }
     ],
     "us": [
@@ -101,30 +101,46 @@
         "publishedAt": "2026-12-27T12:00:00.000Z"
       },
       {
-        "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-27T10:01:00.000Z"
-      },
-      {
-        "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
-        "source": "NPR",
-        "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
-        "country": "Israel",
-        "countryCode": "376",
-        "publishedAt": "2026-12-27T04:25:20.000Z"
+        "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+        "country": "Somalia",
+        "countryCode": "706",
+        "publishedAt": "2026-12-27T20:45:19.000Z"
       }
     ],
     "world": [
       {
-        "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
+        "title": "After France, who will shape the Sahel?",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
-        "country": "Sudan",
-        "countryCode": "729",
-        "publishedAt": "2026-12-27T19:27:35.000Z"
+        "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+        "country": "France",
+        "countryCode": "250",
+        "publishedAt": "2026-12-28T00:33:07.000Z"
+      },
+      {
+        "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+        "country": "Ecuador",
+        "countryCode": "218",
+        "publishedAt": "2026-12-27T23:11:19.000Z"
+      },
+      {
+        "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-27T23:03:37.000Z"
+      },
+      {
+        "title": "Gaza doctor Hussam Abu Safia enters third year in Israeli detention",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/gaza-doctor-hussam-abu-safia-enters-third-year-in-israeli-detention?traffic_source=rss",
+        "country": "Israel",
+        "countryCode": "376",
+        "publishedAt": "2026-12-27T22:41:07.000Z"
       },
       {
         "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
@@ -135,44 +151,12 @@
         "publishedAt": "2026-12-27T19:07:14.000Z"
       },
       {
-        "title": "Manchester United beat Nottingham Forest 2-0 to move out of relegation zone",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone?traffic_source=rss",
-        "country": "United Kingdom",
-        "countryCode": "826",
-        "publishedAt": "2026-12-27T19:04:23.000Z"
-      },
-      {
-        "title": "Rival protests erupt in Bangladesh over Hasina’s return plans",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/rival-protests-erupt-in-bangladesh-over-hasinas-return-plans?traffic_source=rss",
-        "country": "Bangladesh",
-        "countryCode": "050",
-        "publishedAt": "2026-12-27T18:46:51.000Z"
-      },
-      {
-        "title": "Helicopter crash in Nepal kills all four on board",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2026/12/27/helicopter-crash-in-nepal-kills-all-four-on-board?traffic_source=rss",
-        "country": "Nepal",
-        "countryCode": "524",
-        "publishedAt": "2026-12-27T17:59:10.000Z"
-      },
-      {
         "title": "Historic Paris BHV department store closes after 170 years",
         "source": "BBC News",
         "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
         "country": "France",
         "countryCode": "250",
         "publishedAt": "2026-12-27T16:09:39.000Z"
-      },
-      {
-        "title": "France designates de Gaulle home a historic monument",
-        "source": "France 24",
-        "url": "https://www.france24.com/en/france/20261227-france-designates-de-gaulle-home-a-historic-monument",
-        "country": "France",
-        "countryCode": "250",
-        "publishedAt": "2026-12-27T14:21:48.000Z"
       },
       {
         "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
@@ -197,9 +181,33 @@
         "country": "Israel",
         "countryCode": "376",
         "publishedAt": "2026-12-27T09:13:58.000Z"
+      },
+      {
+        "title": "Russians snap up new homes built on Ukraine 'graveyard'",
+        "source": "DW",
+        "url": "https://www.dw.com/en/russians-snap-up-new-homes-built-on-ukraine-graveyard/a-78360176?maca=en-rss-en-world-4025-rdf",
+        "country": "Ukraine",
+        "countryCode": "804",
+        "publishedAt": "2026-12-26T16:03:00.000Z"
       }
     ],
     "tech": [
+      {
+        "title": "Indian courts have more than 50 million pending cases - can AI help?",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+        "country": "India",
+        "countryCode": "356",
+        "publishedAt": "2026-12-28T00:20:31.000Z"
+      },
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-25T14:01:20.000Z"
+      },
       {
         "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
         "source": "Ars Technica",
@@ -241,28 +249,12 @@
         "publishedAt": "2026-12-24T13:00:41.000Z"
       },
       {
-        "title": "Why TV prices are beating inflation",
+        "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-23T00:01:37.000Z"
-      },
-      {
-        "title": "Major Xbox outage resolved after gamers were unable to log in and play games",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cqvggl7ee3j3o?at_medium=RSS&at_campaign=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-22T17:21:29.000Z"
-      },
-      {
-        "title": "FTC sues Roblox and its CEO for 'empty promises' over child safety claims",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-22T11:56:42.000Z"
+        "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+        "country": "Ukraine",
+        "countryCode": "804",
+        "publishedAt": "2026-12-24T12:52:12.000Z"
       },
       {
         "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
@@ -282,14 +274,6 @@
       }
     ],
     "science": [
-      {
-        "title": "US northeast braces for another powerful winter storm",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-27T22:04:40.000Z"
-      },
       {
         "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
         "source": "ScienceDaily",
@@ -329,6 +313,14 @@
         "country": null,
         "countryCode": null,
         "publishedAt": "2026-12-27T09:22:35.000Z"
+      },
+      {
+        "title": "New Manx scheme could pay landowners to help nature",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cq62p2ryk2pko?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-27T07:17:44.000Z"
       },
       {
         "title": "Beavers and their baby create new wetland habitat",
@@ -452,7 +444,7 @@
       "name": "United States",
       "lat": 39.8,
       "lng": -98.6,
-      "count": 16
+      "count": 14
     },
     {
       "code": "376",
@@ -469,6 +461,27 @@
       "count": 3
     },
     {
+      "code": "804",
+      "name": "Ukraine",
+      "lat": 48.4,
+      "lng": 31.2,
+      "count": 2
+    },
+    {
+      "code": "702",
+      "name": "Singapore",
+      "lat": 1.35,
+      "lng": 103.8,
+      "count": 1
+    },
+    {
+      "code": "422",
+      "name": "Lebanon",
+      "lat": 33.9,
+      "lng": 35.9,
+      "count": 1
+    },
+    {
       "code": "156",
       "name": "China",
       "lat": 35.9,
@@ -476,31 +489,10 @@
       "count": 1
     },
     {
-      "code": "643",
-      "name": "Russia",
-      "lat": 61.5,
-      "lng": 105.3,
-      "count": 1
-    },
-    {
-      "code": "364",
-      "name": "Iran",
-      "lat": 32.4,
-      "lng": 53.7,
-      "count": 1
-    },
-    {
-      "code": "246",
-      "name": "Finland",
-      "lat": 63.2,
-      "lng": 25.9,
-      "count": 1
-    },
-    {
-      "code": "562",
-      "name": "Niger",
-      "lat": 16.6,
-      "lng": 9.7,
+      "code": "458",
+      "name": "Malaysia",
+      "lat": 4.2,
+      "lng": 101.9,
       "count": 1
     },
     {
@@ -511,27 +503,6 @@
       "count": 1
     },
     {
-      "code": "180",
-      "name": "DR Congo",
-      "lat": -2.9,
-      "lng": 23.7,
-      "count": 1
-    },
-    {
-      "code": "729",
-      "name": "Sudan",
-      "lat": 12.9,
-      "lng": 30.2,
-      "count": 1
-    },
-    {
-      "code": "826",
-      "name": "United Kingdom",
-      "lat": 54,
-      "lng": -2.5,
-      "count": 1
-    },
-    {
       "code": "050",
       "name": "Bangladesh",
       "lat": 23.7,
@@ -539,10 +510,24 @@
       "count": 1
     },
     {
-      "code": "524",
-      "name": "Nepal",
-      "lat": 28.4,
-      "lng": 84.1,
+      "code": "180",
+      "name": "DR Congo",
+      "lat": -2.9,
+      "lng": 23.7,
+      "count": 1
+    },
+    {
+      "code": "706",
+      "name": "Somalia",
+      "lat": 5.2,
+      "lng": 46.2,
+      "count": 1
+    },
+    {
+      "code": "218",
+      "name": "Ecuador",
+      "lat": -1.8,
+      "lng": -78.2,
       "count": 1
     },
     {
@@ -557,6 +542,13 @@
       "name": "Czechia",
       "lat": 49.8,
       "lng": 15.5,
+      "count": 1
+    },
+    {
+      "code": "356",
+      "name": "India",
+      "lat": 21.1,
+      "lng": 78.4,
       "count": 1
     },
     {
@@ -579,19 +571,19 @@
       "desk": "geopolitics",
       "threads": [
         {
-          "topic": "Israel",
-          "count": 5,
-          "note": "5 stories in the current Geopolitics pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
+          "topic": "Ukraine",
+          "count": 4,
+          "note": "4 stories in the current Geopolitics pool mention Ukraine. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
-          "topic": "Lebanon",
+          "topic": "United States",
           "count": 4,
-          "note": "4 stories in the current Geopolitics pool mention Lebanon. Watch for follow-up reporting and official statements over the next 7 days."
+          "note": "4 stories in the current Geopolitics pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
-          "topic": "Iran",
-          "count": 4,
-          "note": "4 stories in the current Geopolitics pool mention Iran. Watch for follow-up reporting and official statements over the next 7 days."
+          "topic": "Russia",
+          "count": 3,
+          "note": "3 stories in the current Geopolitics pool mention Russia. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -610,18 +602,18 @@
       "threads": [
         {
           "topic": "Israel",
-          "count": 18,
-          "note": "18 stories in the current World pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
-        },
-        {
-          "topic": "Russia",
-          "count": 10,
-          "note": "10 stories in the current World pool mention Russia. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 17,
+          "note": "17 stories in the current World pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "Serbia",
           "count": 9,
           "note": "9 stories in the current World pool mention Serbia. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "France",
+          "count": 9,
+          "note": "9 stories in the current World pool mention France. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -630,18 +622,18 @@
       "threads": [
         {
           "topic": "United States",
-          "count": 9,
-          "note": "9 stories in the current Technology pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
-        },
-        {
-          "topic": "China",
           "count": 8,
-          "note": "8 stories in the current Technology pool mention China. Watch for follow-up reporting and official statements over the next 7 days."
+          "note": "8 stories in the current Technology pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "AI",
-          "count": 7,
-          "note": "7 stories in the current Technology pool mention AI. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 6,
+          "note": "6 stories in the current Technology pool mention AI. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "China",
+          "count": 6,
+          "note": "6 stories in the current Technology pool mention China. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
