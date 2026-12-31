@@ -9,6 +9,7 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='42' fill='%23070708' stroke='%23e01b24' stroke-width='6'/%3E%3Ccircle cx='50' cy='50' r='10' fill='%23e01b24'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
 <link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/signals.css">
 </head>
 <body>
 <div class="app">
@@ -58,6 +59,11 @@
         </div>
       </section>
 
+      <details class="signals-box" id="signalsBox" open>
+        <summary><span>World Signals</span><span class="signals-sub">quakes · disasters · space · weather</span></summary>
+        <div class="signals-scroll" id="signalsBody"><p class="sig-credit">Loading signals&hellip;</p></div>
+      </details>
+
       <details class="forecast-box" id="forecastBox">
         <summary>
           <span class="forecast-title">7-Day Forecast</span>
@@ -105,5 +111,6 @@
 <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/signals.js"></script>
 </body>
 </html>

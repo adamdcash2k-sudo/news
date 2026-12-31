@@ -1,0 +1,19 @@
+/* Knightmare Globe P0 signals panel */
+.signals-box{margin:10px 0;border:1px solid rgba(224,27,36,.35);border-radius:12px;background:rgba(10,10,12,.72);overflow:hidden}
+.signals-box>summary{cursor:pointer;padding:10px 14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;font-size:13px;color:#f2e9e4;list-style:none}
+.signals-box>summary::-webkit-details-marker{display:none}
+.signals-sub{float:right;font-weight:400;text-transform:none;letter-spacing:0;color:#b8a9a3;font-size:12px}
+.signals-scroll{max-height:52vh;overflow:auto;padding:0 14px 12px}
+.sig{padding:10px 0;border-top:1px solid rgba(255,255,255,.08)}
+.sig-head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.sig-head a{color:#ff4650;font-weight:700;text-decoration:none;font-size:13px}
+.sig-meta{color:#b8a9a3;font-size:11px}
+.sig-stale{color:#ffb020}
+.sig-row{display:block;padding:6px 0;color:#f2e9e4;text-decoration:none;font-size:13px;line-height:1.35;border-bottom:1px dotted rgba(255,255,255,.07)}
+.sig-row small{display:block;color:#b8a9a3;font-size:11px;margin-top:2px}
+a.sig-row:hover span{color:#ff4650}
+.sig-alert span{color:#ffb020;font-weight:700}
+.sig-stats{display:flex;gap:16px;flex-wrap:wrap;color:#b8a9a3;font-size:13px}
+.sig-stats b{color:#f2e9e4}
+.sig-credit{color:#8d7f7a;font-size:11px;line-height:1.5;margin:10px 0 2px}
+@media (max-width:760px){.signals-scroll{max-height:44vh}}

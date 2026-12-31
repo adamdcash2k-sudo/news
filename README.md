@@ -33,3 +33,12 @@ python3 -m http.server 8000          # then open http://localhost:8000
 
 Headlines link to their publishers; this site stores headlines and metadata
 only, never article text.
+
+## World Signals (P0 free APIs, Dec 30 2026)
+
+`scripts/fetch-signals.mjs` pulls USGS earthquakes, GDACS disasters, GDELT
+news signal, NOAA SWPC space weather, and NWS Stephenville forecast + Texas
+alerts into `data/signals.json` on the same hourly Actions run. The page reads
+only the cached JSON — never per-visitor API calls. Any source that fails
+keeps its previous section marked stale. Attribution ships in the panel:
+USGS, GDACS, GDELT Project, NOAA SWPC, National Weather Service.

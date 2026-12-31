@@ -1,0 +1,416 @@
+{
+  "generatedAt": "2026-12-31T01:19:53.138Z",
+  "sources": {
+    "usgs": {
+      "label": "USGS Earthquakes",
+      "url": "https://earthquake.usgs.gov/",
+      "fetchedAt": "2026-12-31T01:19:53.774Z",
+      "stale": false,
+      "count": 11,
+      "items": [
+        {
+          "mag": 6,
+          "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+          "time": "2026-12-30T13:08:41.538Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d2",
+          "tsunami": false,
+          "alert": "green",
+          "lon": -66.7402,
+          "lat": -23.9806
+        },
+        {
+          "mag": 5.4,
+          "place": "62 km NNE of Hihifo, Tonga",
+          "time": "2026-12-30T20:25:18.091Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6",
+          "tsunami": false,
+          "alert": "green",
+          "lon": -173.6792,
+          "lat": -15.3972
+        },
+        {
+          "mag": 5.1,
+          "place": "South Indian Ocean",
+          "time": "2026-12-30T19:56:50.098Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey",
+          "tsunami": false,
+          "alert": null,
+          "lon": 88.2862,
+          "lat": -12.6749
+        },
+        {
+          "mag": 5.1,
+          "place": "88 km S of Lata, Solomon Islands",
+          "time": "2026-12-30T04:22:47.732Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ay",
+          "tsunami": false,
+          "alert": null,
+          "lon": 165.6935,
+          "lat": -11.523
+        },
+        {
+          "mag": 5.1,
+          "place": "13 km SSE of Aomori, Japan",
+          "time": "2026-12-30T02:14:09.215Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ah",
+          "tsunami": false,
+          "alert": null,
+          "lon": 140.8193,
+          "lat": 40.7188
+        },
+        {
+          "mag": 5,
+          "place": "West Chile Rise",
+          "time": "2026-12-30T03:48:10.847Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9an",
+          "tsunami": false,
+          "alert": null,
+          "lon": -86.1878,
+          "lat": -40.9735
+        },
+        {
+          "mag": 4.8,
+          "place": "232 km ENE of Neiafu, Tonga",
+          "time": "2026-12-30T18:23:02.959Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec",
+          "tsunami": false,
+          "alert": null,
+          "lon": -172.0961,
+          "lat": -17.577
+        },
+        {
+          "mag": 4.6,
+          "place": "central Mid-Atlantic Ridge",
+          "time": "2026-12-30T21:24:59.949Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv",
+          "tsunami": false,
+          "alert": null,
+          "lon": -18.1903,
+          "lat": -0.1716
+        },
+        {
+          "mag": 4.6,
+          "place": "28 km S of Palaióchora, Greece",
+          "time": "2026-12-30T15:26:58.186Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9df",
+          "tsunami": false,
+          "alert": null,
+          "lon": 23.6644,
+          "lat": 34.9781
+        },
+        {
+          "mag": 4.6,
+          "place": "11 km N of Cortes, Philippines",
+          "time": "2026-12-30T14:11:07.320Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9d9",
+          "tsunami": false,
+          "alert": null,
+          "lon": 126.1867,
+          "lat": 9.3879
+        },
+        {
+          "mag": 4.5,
+          "place": "5 km N of Ahuehuepan, Mexico",
+          "time": "2026-12-30T20:41:46.170Z",
+          "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fb",
+          "tsunami": false,
+          "alert": null,
+          "lon": -99.496,
+          "lat": 18.0594
+        }
+      ]
+    },
+    "gdacs": {
+      "label": "GDACS",
+      "url": "https://www.gdacs.org/",
+      "fetchedAt": "2026-12-31T01:19:55.208Z",
+      "stale": false,
+      "count": 20,
+      "items": [
+        {
+          "type": "DR",
+          "name": "Drought in Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad  and  Tobago, Venezuela",
+          "alert": "orange",
+          "country": "Aruba, Bolivia, Brazil, Colombia, , Ecuador, Guyana, Panama, Peru, Suriname, Trinidad & Tobago, Venezuela",
+          "from": "2026-04-21T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1023877&episodeid=19&eventtype=DR",
+          "lon": -79.547,
+          "lat": 9.161
+        },
+        {
+          "type": "DR",
+          "name": "Drought in Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+          "alert": "orange",
+          "country": "Democratic Republic of Congo, Cameroon, Ethiopia, Kenya, Nigeria, Rwanda, Sudan, South Sudan, Chad, Tanzania, Uganda",
+          "from": "2026-05-21T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1027450&episodeid=18&eventtype=DR",
+          "lon": 31.169,
+          "lat": 8.351
+        },
+        {
+          "type": "DR",
+          "name": "Drought in Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+          "alert": "orange",
+          "country": "Belize, Costa Rica, Dominican Republic, Guatemala, Honduras, Mexico, Nicaragua, Panama, El Salvador",
+          "from": "2026-05-21T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1027449&episodeid=19&eventtype=DR",
+          "lon": -88.561,
+          "lat": 14.402
+        },
+        {
+          "type": "DR",
+          "name": "Drought in Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+          "alert": "orange",
+          "country": "Brunei, Indonesia, Cambodia, Laos, Malaysia, Papua New Guinea, Philippines, Vietnam",
+          "from": "2026-03-21T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1018545&episodeid=25&eventtype=DR",
+          "lon": 107.999,
+          "lat": 13.746
+        },
+        {
+          "type": "EQ",
+          "name": "Earthquake in China",
+          "alert": "orange",
+          "country": "China",
+          "from": "2026-12-26T08:58:07",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1584449&episodeid=1754545&eventtype=EQ",
+          "lon": 105.6369,
+          "lat": 29.0843
+        },
+        {
+          "type": "EQ",
+          "name": "Earthquake in Turkey",
+          "alert": "orange",
+          "country": "Turkey",
+          "from": "2026-12-19T21:36:22",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1583419&episodeid=1753424&eventtype=EQ",
+          "lon": 43.7259,
+          "lat": 38.91
+        },
+        {
+          "type": "TC",
+          "name": "Tropical Cyclone MURASU-26",
+          "alert": "red",
+          "country": "India",
+          "from": "2026-11-01T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1001346&episodeid=10&eventtype=TC",
+          "lon": 80.2,
+          "lat": 15.8
+        },
+        {
+          "type": "TC",
+          "name": "Tropical Cyclone ARNAB-26",
+          "alert": "red",
+          "country": "India",
+          "from": "2026-10-26T00:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1001345&episodeid=10&eventtype=TC",
+          "lon": 81.8,
+          "lat": 16.4
+        },
+        {
+          "type": "TC",
+          "name": "Tropical Cyclone CHAMPI-26",
+          "alert": "red",
+          "country": "Philippines, Guam, Northern Mariana Islands, Japan, China, South Korea",
+          "from": "2026-10-14T12:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1001338&episodeid=46&eventtype=TC",
+          "lon": 127.4,
+          "lat": 31.2
+        },
+        {
+          "type": "EQ",
+          "name": "Earthquake in China",
+          "alert": "orange",
+          "country": "China",
+          "from": "2026-10-22T14:33:40",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1573141&episodeid=1741837&eventtype=EQ",
+          "lon": 93.7797,
+          "lat": 32.3805
+        },
+        {
+          "type": "TC",
+          "name": "Tropical Cyclone SIMON-26",
+          "alert": "orange",
+          "country": "México",
+          "from": "2026-10-07T15:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1001335&episodeid=38&eventtype=TC",
+          "lon": -110.3,
+          "lat": 21.5
+        },
+        {
+          "type": "TC",
+          "name": "Tropical Cyclone ISAIAS-26",
+          "alert": "orange",
+          "country": "United States",
+          "from": "2026-10-06T21:00:00",
+          "url": "https://www.gdacs.org/report.aspx?eventid=1001334&episodeid=20&eventtype=TC",
+          "lon": -84,
+          "lat": 37.5
+        }
+      ]
+    },
+    "gdelt": {
+      "label": "GDELT Project",
+      "url": "https://www.gdeltproject.org/",
+      "fetchedAt": "2026-12-31T01:20:55.585Z",
+      "stale": false,
+      "count": 12,
+      "tone": -2.43,
+      "items": [
+        {
+          "title": "Frederick Agbedi takes senatorial campaign to Bayelsa creeks",
+          "url": "https://punchng.com/reps-minority-leader-takes-senatorial-campaign-to-creeks/",
+          "domain": "punchng.com",
+          "country": "Nigeria",
+          "seen": "20261231T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Powerful storm forces unprecedented postponement of California Rose Parade – Winnipeg Free Press",
+          "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/30/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade",
+          "domain": "winnipegfreepress.com",
+          "country": "Canada",
+          "seen": "20261231T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Rusia anunció una tregua de 48 horas en Ucrania por Año Nuevo en medio de nuevos ataques y negociaciones",
+          "url": "https://www.perfil.com/internacional/rusia-anuncio-una-tregua-de-48-horas-en-ucrania-por-ano-nuevo-en-medio-de-nuevos-ataques-y-negociaciones-auuCr3S37ekt",
+          "domain": "perfil.com",
+          "country": "Argentina",
+          "seen": "20261231T003000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "1分鐘看政治 》 鄭麗文喊下架民進黨 「 要1＋1大於2 」！ 數發部爆46萬戶個資外洩 - 政治",
+          "url": "https://www.chinatimes.com/realtimenews/20261231001061-260407",
+          "domain": "chinatimes.com",
+          "country": "Taiwan",
+          "seen": "20261231T003000Z",
+          "lang": "Chinese"
+        },
+        {
+          "title": "Entra en vigor la tregua por Año Nuevo entre Rusia y Ucrania",
+          "url": "https://eldia.com.do/entra-en-vigor-la-tregua-por-ano-nuevo-entre-rusia-y-ucrania/",
+          "domain": "eldia.com.do",
+          "country": "Dominican Republic",
+          "seen": "20261231T003000Z",
+          "lang": "Spanish"
+        },
+        {
+          "title": "Ukraine and Russia swap hundreds of prisoners before brief ceasefire begins",
+          "url": "https://www.countypress.co.uk/news/national/26856121.ukraine-russia-swap-hundreds-prisoners-brief-ceasefire-begins/",
+          "domain": "countypress.co.uk",
+          "country": null,
+          "seen": "20261231T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Ireland to mark handover of EU Presidency to Lithuania",
+          "url": "https://www.thejournal.ie:443/ireland-to-mark-handover-of-eu-presidency-to-lithuania-7271665-Dec2026/",
+          "domain": "thejournal.ie",
+          "country": "Ireland",
+          "seen": "20261231T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Cần cân bằng cung - cầu thị trường bất động sản",
+          "url": "https://daidoanket.vn/can-can-bang-cung-cau-thi-truong-bat-dong-san.html",
+          "domain": "daidoanket.vn",
+          "country": "Vietnam",
+          "seen": "20261231T003000Z",
+          "lang": "Vietnamese"
+        },
+        {
+          "title": "New Year truce in effect after Kyiv , Moscow swap prisoners",
+          "url": "https://www.odt.co.nz/news/world/new-year-truce-in-effect-after-kyiv-moscow-swap-prisoners-cwlau2f0",
+          "domain": "odt.co.nz",
+          "country": "New Zealand",
+          "seen": "20261231T003000Z",
+          "lang": "English"
+        },
+        {
+          "title": "Закрутила роман із дипломатом і зникла . США підозрюють адвокатку в роботі на китайську розвідку",
+          "url": "https://gordonua.com/ukr/section-worldnews/news-zakrutyla-roman-iz-dyplomatom-i-znykla-ssha-pidozryuyut-advokatku-u-roboti-na-kytaysku-rozvidku-31-12-2026.html",
+          "domain": "gordonua.com",
+          "country": "Ukraine",
+          "seen": "20261231T003000Z",
+          "lang": "Ukrainian"
+        },
+        {
+          "title": "Wie sich Miami auf eine Massenzuwanderung aus Kuba vorbereitet",
+          "url": "https://www.wlz-online.de/politik/wie-sich-miami-auf-eine-massenzuwanderung-aus-kuba-vorbereitet-zr-94660125.html",
+          "domain": "wlz-online.de",
+          "country": "Germany",
+          "seen": "20261231T003000Z",
+          "lang": "German"
+        },
+        {
+          "title": "Comunali 2027 , Sanesi dalla Lega verso Fratelli dItalia . Frizioni per la guida della Provincia",
+          "url": "https://www.ilmessaggero.it/rieti/rieti_elezioni_comunali_centrodestra_forza_italia_lega-9978829.html",
+          "domain": "ilmessaggero.it",
+          "country": "Italy",
+          "seen": "20261231T003000Z",
+          "lang": "Italian"
+        }
+      ]
+    },
+    "swpc": {
+      "label": "NOAA Space Weather Prediction Center",
+      "url": "https://www.swpc.noaa.gov/",
+      "fetchedAt": "2026-12-31T01:20:56.204Z",
+      "stale": false,
+      "kp": 2.67,
+      "kpTime": "2026-12-30T21:00:00",
+      "scales": {
+        "R": "0",
+        "S": "0",
+        "G": "0"
+      },
+      "solarWindKms": null
+    },
+    "nws": {
+      "label": "National Weather Service",
+      "url": "https://www.weather.gov/",
+      "fetchedAt": "2026-12-31T01:20:57.506Z",
+      "stale": false,
+      "place": "Stephenville, TX",
+      "periods": [
+        {
+          "name": "Tonight",
+          "temp": 42,
+          "unit": "F",
+          "wind": "5 to 10 mph",
+          "short": "Clear",
+          "precip": 0
+        },
+        {
+          "name": "Thursday",
+          "temp": 69,
+          "unit": "F",
+          "wind": "10 to 15 mph",
+          "short": "Patchy Fog then Sunny",
+          "precip": 0
+        },
+        {
+          "name": "Thursday Night",
+          "temp": 53,
+          "unit": "F",
+          "wind": "10 mph",
+          "short": "Partly Cloudy",
+          "precip": 0
+        },
+        {
+          "name": "New Year's Day",
+          "temp": 73,
+          "unit": "F",
+          "wind": "5 to 15 mph",
+          "short": "Mostly Sunny",
+          "precip": 0
+        }
+      ],
+      "alertCount": 0,
+      "alerts": []
+    }
+  }
+}
