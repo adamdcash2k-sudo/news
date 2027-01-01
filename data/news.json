@@ -1,7 +1,47 @@
 {
-  "generatedAt": "2027-01-01T12:55:29.170Z",
+  "generatedAt": "2027-01-01T20:54:43.931Z",
   "desks": {
     "geopolitics": [
+      {
+        "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "country": "Iran",
+        "countryCode": "364",
+        "publishedAt": "2027-01-01T20:52:08.000Z"
+      },
+      {
+        "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
+        "country": "Yemen",
+        "countryCode": "887",
+        "publishedAt": "2027-01-01T18:19:04.000Z"
+      },
+      {
+        "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-01T18:18:02.000Z"
+      },
+      {
+        "title": "Trump escalates trade war with Canada over vehicle tariffs",
+        "source": "France 24",
+        "url": "https://www.france24.com/en/trump-escalates-trade-war-with-canada-over-vehicle-tariffs",
+        "country": "Canada",
+        "countryCode": "124",
+        "publishedAt": "2027-01-01T15:07:29.000Z"
+      },
+      {
+        "title": "Lebanon says 24 soldiers, security personnel, wounded by protesters",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/lebanon-says-24-soldiers-security-personnel-wounded-by-protesters?traffic_source=rss",
+        "country": "Lebanon",
+        "countryCode": "422",
+        "publishedAt": "2027-01-01T14:47:35.000Z"
+      },
       {
         "title": "Six civilians killed in Ukraine truce",
         "source": "France 24",
@@ -11,28 +51,12 @@
         "publishedAt": "2027-01-01T11:44:04.000Z"
       },
       {
-        "title": "Iran to host foreign ministers of five nations for regional security talks",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks?traffic_source=rss",
-        "country": "Iran",
-        "countryCode": "364",
-        "publishedAt": "2027-01-01T08:07:19.000Z"
-      },
-      {
         "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
         "source": "BBC News",
         "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
         "country": "United States",
         "countryCode": "840",
         "publishedAt": "2026-12-31T21:12:28.000Z"
-      },
-      {
-        "title": "Pakistan: Dozens killed as Baloch rebels target army post",
-        "source": "DW",
-        "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
-        "country": "Pakistan",
-        "countryCode": "586",
-        "publishedAt": "2026-12-31T21:01:00.000Z"
       },
       {
         "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -51,39 +75,31 @@
         "publishedAt": "2026-12-30T13:02:34.000Z"
       },
       {
-        "title": "'A flood of emotions' - One year on from deadly Swiss ski resort fire",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/videos/cmlyygv2xp23o?at_medium=RSS&at_campaign=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2027-01-01T12:16:53.000Z"
-      },
-      {
-        "title": "Indian-administered Kashmir mourns avalanche victims",
+        "title": "Goma residents cling to hope for 2027 amid persistent insecurity",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/01-01-msv-gurez-avalanche-kashmir-rescue?traffic_source=rss",
-        "country": "India",
-        "countryCode": "356",
-        "publishedAt": "2027-01-01T12:01:22.000Z"
-      },
-      {
-        "title": "Can Japan break China's grip on rare earths?",
-        "source": "DW",
-        "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
-        "country": "Japan",
-        "countryCode": "392",
-        "publishedAt": "2027-01-01T12:00:00.000Z"
-      },
-      {
-        "title": "Ethiopia’s elusive quest for regional hegemony",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/opinions/2027/1/1/ethiopias-elusive-quest-for-regional-hegemony?traffic_source=rss",
-        "country": "Ethiopia",
-        "countryCode": "231",
-        "publishedAt": "2027-01-01T11:59:41.000Z"
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/goma-residents-cling-to-hope-for-2027-amid-persistent-insecurity?traffic_source=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-01T20:41:10.000Z"
       }
     ],
     "us": [
+      {
+        "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+        "source": "NPR",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-01T17:24:12.000Z"
+      },
+      {
+        "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+        "source": "NPR",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-01T14:44:40.000Z"
+      },
       {
         "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
         "source": "NPR",
@@ -109,36 +125,28 @@
         "publishedAt": "2027-01-01T09:17:05.000Z"
       },
       {
-        "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+        "title": "The year ahead: What the world can expect in 2027",
         "source": "NPR",
-        "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent",
+        "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
         "country": "United States",
         "countryCode": "840",
-        "publishedAt": "2026-12-31T22:50:49.000Z"
+        "publishedAt": "2027-01-01T05:00:00.000Z"
       },
       {
-        "title": "Latin America’s failure to stand together on Cuba emboldens Trump",
+        "title": "Cuba’s Castro makes first address since US attack",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/opinions/2027/1/1/latin-americas-failure-to-stand-together-on-cuba-emboldens-trump?traffic_source=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2027-01-01T07:06:38.000Z"
+        "url": "https://www.aljazeera.com/news/2027/1/1/cubas-castro-makes-first-address-since-us-attack?traffic_source=rss",
+        "country": "Cuba",
+        "countryCode": "192",
+        "publishedAt": "2027-01-01T15:30:23.000Z"
       },
       {
-        "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2027-01-01T05:59:38.000Z"
-      },
-      {
-        "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
         "country": "United States",
         "countryCode": "840",
-        "publishedAt": "2027-01-01T02:52:11.000Z"
+        "publishedAt": "2027-01-01T15:21:46.000Z"
       },
       {
         "title": "Why has the US banned Chinese cars?",
@@ -155,114 +163,122 @@
         "country": "United States",
         "countryCode": "840",
         "publishedAt": "2026-12-31T12:33:17.000Z"
-      },
-      {
-        "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-31T10:11:44.000Z"
       }
     ],
     "world": [
       {
-        "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+        "title": "UN peacekeepers begin withdrawal from Lebanon after mandate ends",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
-        "country": "Indonesia",
-        "countryCode": "360",
-        "publishedAt": "2027-01-01T11:50:58.000Z"
+        "url": "https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss",
+        "country": "Lebanon",
+        "countryCode": "422",
+        "publishedAt": "2027-01-01T20:18:34.000Z"
       },
       {
-        "title": "Israeli strikes kill 13 Palestinians in Gaza, rescuers say",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
+        "title": "Thousands take part in Dutch new year dive into sea",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/thousands-take-part-in-dutch-new-year-dive-into-sea?traffic_source=rss",
+        "country": "Netherlands",
+        "countryCode": "528",
+        "publishedAt": "2027-01-01T20:00:43.000Z"
+      },
+      {
+        "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
+        "country": "Sudan",
+        "countryCode": "729",
+        "publishedAt": "2027-01-01T19:59:05.000Z"
+      },
+      {
+        "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
         "country": "Israel",
         "countryCode": "376",
-        "publishedAt": "2027-01-01T11:03:29.000Z"
+        "publishedAt": "2027-01-01T19:23:44.000Z"
       },
       {
-        "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-        "country": "Cuba",
-        "countryCode": "192",
-        "publishedAt": "2027-01-01T10:41:37.000Z"
-      },
-      {
-        "title": "Why is Trump invoking a Cold War-era anti-communist law after Cuba attack?",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/why-is-trump-invoking-a-cold-war-era-anti-communist-law-after-cuba-attack?traffic_source=rss",
-        "country": "Cuba",
-        "countryCode": "192",
-        "publishedAt": "2027-01-01T10:31:00.000Z"
-      },
-      {
-        "title": "New Year protests erupt in Berlin over house evictions",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-protests-erupt-in-berlin-over-house-evictions?traffic_source=rss",
-        "country": "Germany",
-        "countryCode": "276",
-        "publishedAt": "2027-01-01T09:57:56.000Z"
-      },
-      {
-        "title": "Groundbreaking law to create ‘smoke-free’ generation in the UK comes into force",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/groundbreaking-law-to-create-smoke-free-generation-in-the-uk-comes-into-force?traffic_source=rss",
-        "country": "United Kingdom",
-        "countryCode": "826",
-        "publishedAt": "2027-01-01T09:41:06.000Z"
-      },
-      {
-        "title": "France’s 2027 presidential election has the country and Europe on edge",
+        "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
         "source": "France 24",
-        "url": "https://www.france24.com/en/france/20270101-france-s-2027-presidential-election-has-the-country-and-europe-on-edge",
-        "country": "France",
-        "countryCode": "250",
-        "publishedAt": "2027-01-01T06:29:22.000Z"
+        "url": "https://www.france24.com/en/asia-pacific/20270101-at-least-72-dead-in-indian-kashmir-after-himalayan-avalanche-goes-undetected-for-days",
+        "country": "India",
+        "countryCode": "356",
+        "publishedAt": "2027-01-01T18:02:14.000Z"
       },
       {
-        "title": "Turkey: LGBTQ+ community under pressure expects worse in 2027",
+        "title": "Europe's crucial elections: What to expect in 2027",
         "source": "DW",
-        "url": "https://www.dw.com/en/turkey-lgbtq-community-under-pressure-expects-worse-in-2027/a-80066324?maca=en-rss-en-world-4025-rdf",
-        "country": "Turkey",
-        "countryCode": "792",
-        "publishedAt": "2027-01-01T06:00:00.000Z"
-      },
-      {
-        "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.dw.com/en/europe-s-crucial-elections-what-to-expect-in-2027/a-80282488?maca=en-rss-en-world-4025-rdf",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2027-01-01T01:08:55.000Z"
+        "publishedAt": "2027-01-01T16:14:00.000Z"
       },
       {
-        "title": "Fireworks, drones and bell tolling at new year celebrations across the world",
+        "title": "As war drags on, what are Russians' hopes and fears for 2027?",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
+        "country": "Russia",
+        "countryCode": "643",
+        "publishedAt": "2027-01-01T14:39:55.000Z"
+      },
+      {
+        "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
+        "source": "France 24",
+        "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-31T22:01:34.000Z"
+        "publishedAt": "2027-01-01T14:33:31.000Z"
+      },
+      {
+        "title": "2026 in Review: The year's best sports moments",
+        "source": "France 24",
+        "url": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-01T12:46:27.000Z"
+      },
+      {
+        "title": "Can Japan break China's grip on rare earths?",
+        "source": "DW",
+        "url": "https://www.dw.com/en/can-japan-break-china-s-grip-on-rare-earths/a-80330758?maca=en-rss-en-world-4025-rdf",
+        "country": "Japan",
+        "countryCode": "392",
+        "publishedAt": "2027-01-01T12:00:00.000Z"
       }
     ],
     "tech": [
       {
-        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "title": "Exotic quantum vortexes can be modeled with soap bubbles",
         "source": "Ars Technica",
-        "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+        "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-31T13:00:55.000Z"
+        "publishedAt": "2027-01-01T19:01:50.000Z"
       },
       {
-        "title": "The best cars Ars Technica drove in 2026",
+        "title": "Bacterial debris can reset cells' internal clocks",
         "source": "Ars Technica",
-        "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+        "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-31T12:00:03.000Z"
+        "publishedAt": "2027-01-01T17:01:02.000Z"
+      },
+      {
+        "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-01T16:21:15.000Z"
+      },
+      {
+        "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-01T14:11:07.000Z"
       },
       {
         "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
@@ -271,22 +287,6 @@
         "country": "Australia",
         "countryCode": "036",
         "publishedAt": "2026-12-31T01:52:39.000Z"
-      },
-      {
-        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-30T21:07:58.000Z"
-      },
-      {
-        "title": "The Trump Administration doesn't have a science policy; it has four",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-30T20:12:33.000Z"
       },
       {
         "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
@@ -305,31 +305,47 @@
         "publishedAt": "2026-12-30T15:32:19.000Z"
       },
       {
-        "title": "Indian courts have more than 50 million pending cases - can AI help?",
+        "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
-        "country": "India",
-        "countryCode": "356",
-        "publishedAt": "2026-12-28T00:20:31.000Z"
-      },
-      {
-        "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
-        "source": "Ars Technica",
-        "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+        "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-30T13:00:27.000Z"
+        "publishedAt": "2026-12-29T01:44:59.000Z"
       },
       {
-        "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+        "title": "Strange prehistoric squid was the chunkiest of its kind",
         "source": "Ars Technica",
-        "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+        "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
         "country": null,
         "countryCode": null,
-        "publishedAt": "2026-12-30T12:00:04.000Z"
+        "publishedAt": "2027-01-01T13:00:00.000Z"
+      },
+      {
+        "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+        "source": "Ars Technica",
+        "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-31T13:00:55.000Z"
       }
     ],
     "science": [
+      {
+        "title": "Why the world’s best coffee could taste worse in the future",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+        "country": "Ethiopia",
+        "countryCode": "231",
+        "publishedAt": "2027-01-01T14:09:49.000Z"
+      },
+      {
+        "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-01T12:53:41.000Z"
+      },
       {
         "title": "Trust hopes to return wild beavers to county in 2027",
         "source": "BBC News",
@@ -363,6 +379,14 @@
         "publishedAt": "2027-01-01T05:00:00.000Z"
       },
       {
+        "title": "BBC Inside Science",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2026-12-31T21:00:00.000Z"
+      },
+      {
         "title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
         "source": "BBC News",
         "url": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
@@ -371,20 +395,12 @@
         "publishedAt": "2026-12-31T19:11:20.000Z"
       },
       {
-        "title": "Wildcats breed in England for first time in a century",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cmx22y85enewo?at_medium=RSS&at_campaign=rss",
-        "country": "United Kingdom",
-        "countryCode": "826",
-        "publishedAt": "2026-12-31T16:30:59.000Z"
-      },
-      {
-        "title": "Artemis III SLS Short Stack Rolls Out",
-        "source": "NASA",
-        "url": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-31T15:38:20.000Z"
+        "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261216074032.htm",
+        "country": "Brazil",
+        "countryCode": "076",
+        "publishedAt": "2026-12-31T14:48:01.000Z"
       },
       {
         "title": "Scientists unlock nature’s secret recipe for a rare cancer-fighting compound",
@@ -393,25 +409,41 @@
         "country": null,
         "countryCode": null,
         "publishedAt": "2026-12-31T10:27:35.000Z"
-      },
-      {
-        "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
-        "source": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
-        "country": "Australia",
-        "countryCode": "036",
-        "publishedAt": "2026-12-31T09:07:41.000Z"
-      },
-      {
-        "title": "Counting Down to 2027: One",
-        "source": "NASA",
-        "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-        "country": "New Zealand",
-        "countryCode": "554",
-        "publishedAt": "2026-12-31T05:00:00.000Z"
       }
     ],
     "local": [
+      {
+        "title": "Traffic accident — Stephenville",
+        "source": "Erath Comanche Scanner",
+        "url": "https://erathcomanchescanner.com/incidents/488",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-01T19:42:00.000Z"
+      },
+      {
+        "title": "Woods Furniture & Mattress Gallery introduces new rewards program for shoppers.",
+        "source": "Beneath the Surface News",
+        "url": "https://www.beneaththesurfacenews.com/post/woods-furniture-mattress-gallery-introduces-new-rewards-program-for-shoppers",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-01T17:50:54.000Z"
+      },
+      {
+        "title": "New Year’s Day accident claims 3 young lives.",
+        "source": "Beneath the Surface News",
+        "url": "https://www.beneaththesurfacenews.com/post/new-year-s-day-accident-claims-3-young-lives",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-01T15:59:06.000Z"
+      },
+      {
+        "title": "Wolf Point by Lisa Howells",
+        "source": "Beneath the Surface News",
+        "url": "https://www.beneaththesurfacenews.com/post/wolf-point-by-lisa-howells",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-01T14:13:13.000Z"
+      },
       {
         "title": "A report of a single-vehicle rollover was received in the 3000 block of US 67, e — Comanche County",
         "source": "Erath Comanche Scanner",
@@ -437,14 +469,6 @@
         "publishedAt": "2027-01-01T06:07:00.000Z"
       },
       {
-        "title": "EMS has been paged to Taco Bell at 2769 West Washington St for a reported medica — Stephenville",
-        "source": "Erath Comanche Scanner",
-        "url": "https://erathcomanchescanner.com/incidents/484",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2027-01-01T04:46:00.000Z"
-      },
-      {
         "title": "A year to remember, a new year to embrace.",
         "source": "Beneath the Surface News",
         "url": "https://www.beneaththesurfacenews.com/post/a-year-to-remember-a-new-year-to-embrace",
@@ -467,30 +491,6 @@
         "country": "United States",
         "countryCode": "840",
         "publishedAt": "2026-12-30T03:45:00.000Z"
-      },
-      {
-        "title": "Stephenville police respond to possible ‘swatting’ call in downtown area.",
-        "source": "Beneath the Surface News",
-        "url": "https://www.beneaththesurfacenews.com/post/stephenville-police-respond-to-possible-swatting-call-in-downtown-area",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-30T02:22:56.000Z"
-      },
-      {
-        "title": "Tarleton State Baseball alum Phetluangsy signs pro contract with Milwaukee Milkmen",
-        "source": "The Flash Today",
-        "url": "https://theflashtoday.com/2026/12/29/tarleton-state-baseball-alum-phetluangsy-signs-pro-contract-with-milwaukee-milkmen/",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-29T19:26:00.000Z"
-      },
-      {
-        "title": "Accident claims the life of Stephenville man.",
-        "source": "Beneath the Surface News",
-        "url": "https://www.beneaththesurfacenews.com/post/accident-claims-the-life-of-stephenville-man",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-29T17:39:42.000Z"
       }
     ]
   },
@@ -500,42 +500,28 @@
       "name": "United States",
       "lat": 39.8,
       "lng": -98.6,
-      "count": 25
+      "count": 23
     },
     {
-      "code": "356",
-      "name": "India",
-      "lat": 21.1,
-      "lng": 78.4,
+      "code": "422",
+      "name": "Lebanon",
+      "lat": 33.9,
+      "lng": 35.9,
       "count": 2
     },
     {
-      "code": "192",
-      "name": "Cuba",
-      "lat": 21.5,
-      "lng": -78.7,
+      "code": "729",
+      "name": "Sudan",
+      "lat": 12.9,
+      "lng": 30.2,
       "count": 2
     },
     {
-      "code": "826",
-      "name": "United Kingdom",
-      "lat": 54,
-      "lng": -2.5,
+      "code": "643",
+      "name": "Russia",
+      "lat": 61.5,
+      "lng": 105.3,
       "count": 2
-    },
-    {
-      "code": "036",
-      "name": "Australia",
-      "lat": -25.3,
-      "lng": 133.8,
-      "count": 2
-    },
-    {
-      "code": "804",
-      "name": "Ukraine",
-      "lat": 48.4,
-      "lng": 31.2,
-      "count": 1
     },
     {
       "code": "364",
@@ -545,45 +531,38 @@
       "count": 1
     },
     {
-      "code": "586",
-      "name": "Pakistan",
-      "lat": 30.4,
-      "lng": 69.3,
+      "code": "887",
+      "name": "Yemen",
+      "lat": 15.6,
+      "lng": 47.6,
       "count": 1
     },
     {
-      "code": "729",
-      "name": "Sudan",
-      "lat": 12.9,
-      "lng": 30.2,
+      "code": "124",
+      "name": "Canada",
+      "lat": 56.1,
+      "lng": -106.3,
       "count": 1
     },
     {
-      "code": "643",
-      "name": "Russia",
-      "lat": 61.5,
-      "lng": 105.3,
+      "code": "804",
+      "name": "Ukraine",
+      "lat": 48.4,
+      "lng": 31.2,
       "count": 1
     },
     {
-      "code": "392",
-      "name": "Japan",
-      "lat": 36.2,
-      "lng": 138.3,
+      "code": "192",
+      "name": "Cuba",
+      "lat": 21.5,
+      "lng": -78.7,
       "count": 1
     },
     {
-      "code": "231",
-      "name": "Ethiopia",
-      "lat": 9.1,
-      "lng": 40.5,
-      "count": 1
-    },
-    {
-      "code": "360",
-      "name": "Indonesia",
-      "lat": -0.8,
-      "lng": 113.9,
+      "code": "528",
+      "name": "Netherlands",
+      "lat": 52.2,
+      "lng": 5.3,
       "count": 1
     },
     {
@@ -594,31 +573,38 @@
       "count": 1
     },
     {
-      "code": "276",
-      "name": "Germany",
-      "lat": 51.1,
-      "lng": 10.4,
+      "code": "356",
+      "name": "India",
+      "lat": 21.1,
+      "lng": 78.4,
       "count": 1
     },
     {
-      "code": "250",
-      "name": "France",
-      "lat": 46.6,
-      "lng": 2.5,
+      "code": "392",
+      "name": "Japan",
+      "lat": 36.2,
+      "lng": 138.3,
       "count": 1
     },
     {
-      "code": "792",
-      "name": "Turkey",
-      "lat": 39,
-      "lng": 35.2,
+      "code": "036",
+      "name": "Australia",
+      "lat": -25.3,
+      "lng": 133.8,
       "count": 1
     },
     {
-      "code": "554",
-      "name": "New Zealand",
-      "lat": -41.8,
-      "lng": 172.8,
+      "code": "231",
+      "name": "Ethiopia",
+      "lat": 9.1,
+      "lng": 40.5,
+      "count": 1
+    },
+    {
+      "code": "076",
+      "name": "Brazil",
+      "lat": -14.2,
+      "lng": -51.9,
       "count": 1
     }
   ],
@@ -627,19 +613,19 @@
       "desk": "geopolitics",
       "threads": [
         {
-          "topic": "Ukraine",
-          "count": 10,
-          "note": "10 stories in the current Geopolitics pool mention Ukraine. Watch for follow-up reporting and official statements over the next 7 days."
-        },
-        {
           "topic": "United States",
-          "count": 8,
-          "note": "8 stories in the current Geopolitics pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 12,
+          "note": "12 stories in the current Geopolitics pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
-          "topic": "Russia",
-          "count": 6,
-          "note": "6 stories in the current Geopolitics pool mention Russia. Watch for follow-up reporting and official statements over the next 7 days."
+          "topic": "Cuba",
+          "count": 9,
+          "note": "9 stories in the current Geopolitics pool mention Cuba. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "Ukraine",
+          "count": 8,
+          "note": "8 stories in the current Geopolitics pool mention Ukraine. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -647,14 +633,14 @@
       "desk": "us",
       "threads": [
         {
-          "topic": "Iran",
-          "count": 4,
-          "note": "4 stories in the current U.S. pool mention Iran. Watch for follow-up reporting and official statements over the next 7 days."
-        },
-        {
           "topic": "United States",
           "count": 4,
           "note": "4 stories in the current U.S. pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "Iran",
+          "count": 4,
+          "note": "4 stories in the current U.S. pool mention Iran. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "China",
@@ -668,18 +654,18 @@
       "threads": [
         {
           "topic": "United States",
-          "count": 23,
-          "note": "23 stories in the current World pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 24,
+          "note": "24 stories in the current World pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
-          "topic": "Cuba",
-          "count": 12,
-          "note": "12 stories in the current World pool mention Cuba. Watch for follow-up reporting and official statements over the next 7 days."
+          "topic": "Israel",
+          "count": 15,
+          "note": "15 stories in the current World pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "Iran",
-          "count": 9,
-          "note": "9 stories in the current World pool mention Iran. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 8,
+          "note": "8 stories in the current World pool mention Iran. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -688,8 +674,8 @@
       "threads": [
         {
           "topic": "AI",
-          "count": 7,
-          "note": "7 stories in the current Technology pool mention AI. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 6,
+          "note": "6 stories in the current Technology pool mention AI. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "United States",
@@ -708,13 +694,13 @@
       "threads": [
         {
           "topic": "United States",
-          "count": 15,
-          "note": "15 stories in the current Science pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 13,
+          "note": "13 stories in the current Science pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "space",
-          "count": 10,
-          "note": "10 stories in the current Science pool mention space. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 9,
+          "note": "9 stories in the current Science pool mention space. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "United Kingdom",
@@ -733,13 +719,13 @@
         },
         {
           "topic": "Erath",
-          "count": 35,
-          "note": "35 stories in the current Local pool mention Erath. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 33,
+          "note": "33 stories in the current Local pool mention Erath. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
-          "topic": "fire",
+          "topic": "United States",
           "count": 27,
-          "note": "27 stories in the current Local pool mention fire. Watch for follow-up reporting and official statements over the next 7 days."
+          "note": "27 stories in the current Local pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     }
