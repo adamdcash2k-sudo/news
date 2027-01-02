@@ -1,46 +1,46 @@
 {
-  "generatedAt": "2027-01-02T02:01:34.210Z",
+  "generatedAt": "2027-01-02T09:17:32.768Z",
   "desks": {
     "geopolitics": [
       {
-        "title": "Iran fires missiles at Israel in retaliation to US-Israeli strikes",
+        "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-        "country": "Israel",
-        "countryCode": "376",
-        "publishedAt": "2027-01-02T01:29:08.000Z"
-      },
-      {
-        "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss",
         "country": "Iran",
         "countryCode": "364",
-        "publishedAt": "2027-01-02T00:00:00.000Z"
+        "publishedAt": "2027-01-02T08:32:40.000Z"
       },
       {
-        "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+        "title": "What we know about US and Israel's latest strikes on Iran",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-02T08:23:17.000Z"
+      },
+      {
+        "title": "US-Israeli strikes hit cities across Iran as casualties mount",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss",
-        "country": "Ukraine",
-        "countryCode": "804",
-        "publishedAt": "2027-01-01T23:37:25.000Z"
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-cities-across-iran-as-casualties-mount?traffic_source=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-02T08:13:06.000Z"
       },
       {
-        "title": "DR Congo and rebel alliance agree to month-long ceasefire",
+        "title": "Watch: Moment strikes hit Iran, sending clouds of smoke into sky",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+        "country": "Iran",
+        "countryCode": "364",
+        "publishedAt": "2027-01-02T06:53:12.000Z"
+      },
+      {
+        "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
         "source": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20270101-dr-congo-and-rebel-alliance-agree-to-month-long-ceasefire",
-        "country": "DR Congo",
-        "countryCode": "180",
-        "publishedAt": "2027-01-01T21:31:53.000Z"
-      },
-      {
-        "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-        "country": "Yemen",
-        "countryCode": "887",
-        "publishedAt": "2027-01-01T18:19:04.000Z"
+        "url": "https://www.france24.com/en/europe/20270101-russia-ukraine-accuse-each-other-violations-fragile-new-year-ceasefire-ends",
+        "country": "Russia",
+        "countryCode": "643",
+        "publishedAt": "2027-01-01T21:59:01.000Z"
       },
       {
         "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
@@ -59,20 +59,20 @@
         "publishedAt": "2027-01-01T15:07:29.000Z"
       },
       {
-        "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2026-12-31T21:12:28.000Z"
-      },
-      {
         "title": "Pakistan: Dozens killed as Baloch rebels target army post",
         "source": "DW",
         "url": "https://www.dw.com/en/pakistan-dozens-killed-as-baloch-rebels-target-army-post/a-80327640?maca=en-rss-en-world-4025-rdf",
         "country": "Pakistan",
         "countryCode": "586",
         "publishedAt": "2026-12-31T21:01:00.000Z"
+      },
+      {
+        "title": "After US airstrikes, an uneasy calm in Havana",
+        "source": "DW",
+        "url": "https://www.dw.com/en/after-us-airstrikes-an-uneasy-calm-in-havana/a-80325266?maca=en-rss-en-world-4025-rdf",
+        "country": "Cuba",
+        "countryCode": "192",
+        "publishedAt": "2026-12-31T15:46:00.000Z"
       },
       {
         "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
@@ -85,6 +85,14 @@
     ],
     "us": [
       {
+        "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+        "source": "NPR",
+        "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-02T03:38:24.000Z"
+      },
+      {
         "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
         "source": "NPR",
         "url": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california",
@@ -93,28 +101,12 @@
         "publishedAt": "2027-01-02T01:13:46.000Z"
       },
       {
-        "title": "The U.S. and Israel have launched new strikes against Iran",
-        "source": "NPR",
-        "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran",
-        "country": "Iran",
-        "countryCode": "364",
-        "publishedAt": "2027-01-01T23:48:46.000Z"
-      },
-      {
         "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
         "source": "NPR",
         "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
         "country": "United States",
         "countryCode": "840",
         "publishedAt": "2027-01-01T14:44:40.000Z"
-      },
-      {
-        "title": "Trump weighs new attacks on Iran. And, what the world can expect for the year ahead",
-        "source": "NPR",
-        "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027",
-        "country": "Iran",
-        "countryCode": "364",
-        "publishedAt": "2027-01-01T12:23:19.000Z"
       },
       {
         "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
@@ -141,62 +133,102 @@
         "publishedAt": "2027-01-01T09:17:05.000Z"
       },
       {
-        "title": "US Media reports Israel tried to assassinate Iran’s Supreme Leader",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-        "country": "Iran",
-        "countryCode": "364",
-        "publishedAt": "2027-01-02T01:30:16.000Z"
-      },
-      {
-        "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+        "title": "Smokejumping and other unusual career paths to new US Congress",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+        "url": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
         "country": "United States",
         "countryCode": "840",
-        "publishedAt": "2027-01-01T23:42:46.000Z"
+        "publishedAt": "2027-01-02T08:45:58.000Z"
       },
       {
-        "title": "Trump says US and Israel have resumed strikes on Iran",
+        "title": "Iranians take to streets in show of defiance following US-Israel strikes",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss",
+        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iranians-take-to-streets-in-show-of-defiance-following-us-israel-strikes?traffic_source=rss",
         "country": "United States",
         "countryCode": "840",
-        "publishedAt": "2027-01-01T23:42:40.000Z"
+        "publishedAt": "2027-01-02T08:37:02.000Z"
+      },
+      {
+        "title": "🔴 Saudi Arabia, Bahrain, Iraq, Oman… Iran hits back after US-Israeli strikes. Follow our live coverage",
+        "source": "France 24",
+        "url": "https://www.france24.com/en/middle-east/20270102-live-the-us-and-israel-strike-iran-with-mother-of-all-bombs-tehran-responds",
+        "country": "Saudi Arabia",
+        "countryCode": "682",
+        "publishedAt": "2027-01-02T08:06:55.000Z"
+      },
+      {
+        "title": "US-Israeli ‘brutal aggression’ won’t force Iran into surrender: Pezeshkian",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/us-israeli-brutal-aggression-wont-force-iran-into-surrender-pezeshkian?traffic_source=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2027-01-02T07:40:24.000Z"
       }
     ],
     "world": [
       {
-        "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+        "title": "From asylum rules to citizenship: How Europe has changed for migrants",
+        "source": "DW",
+        "url": "https://www.dw.com/en/from-asylum-rules-to-citizenship-how-europe-has-changed-for-migrants/a-80218212?maca=en-rss-en-world-4025-rdf",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-02T08:52:00.000Z"
+      },
+      {
+        "title": "January transfer window 2027: Targets, clubs, dates and more",
         "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss",
+        "url": "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-02T08:10:13.000Z"
+      },
+      {
+        "title": "Iraq and Lebanon: Is Iran’s regional influence at a turning point?",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss",
+        "country": "Iran",
+        "countryCode": "364",
+        "publishedAt": "2027-01-02T08:09:05.000Z"
+      },
+      {
+        "title": "Sabalenka aims for ‘more control’ of emotions with Federer’s ex-coach",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss",
+        "country": "Belarus",
+        "countryCode": "112",
+        "publishedAt": "2027-01-02T08:03:20.000Z"
+      },
+      {
+        "title": "Who was Saeed Jalili, top Iranian official confirmed dead in strikes?",
+        "source": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss",
+        "country": "Iran",
+        "countryCode": "364",
+        "publishedAt": "2027-01-02T08:01:11.000Z"
+      },
+      {
+        "title": "Myanmar rings in new year with Rain, the biggest K-pop act to perform since the coup",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo?at_medium=RSS&at_campaign=rss",
+        "country": "Myanmar",
+        "countryCode": "104",
+        "publishedAt": "2027-01-02T02:33:52.000Z"
+      },
+      {
+        "title": "How Pepsi lost its fizz in the soda wars",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cwzr5gk76vj6o?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-02T01:07:52.000Z"
+      },
+      {
+        "title": "Celebratory gunfire during Texas new year celebrations leaves one dead and eight hurt",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cre339210x1ko?at_medium=RSS&at_campaign=rss",
         "country": "United States",
         "countryCode": "840",
-        "publishedAt": "2027-01-01T23:32:57.000Z"
-      },
-      {
-        "title": "UK migrant crossings fall to lowest level in six years in 2026",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
-        "country": "United Kingdom",
-        "countryCode": "826",
-        "publishedAt": "2027-01-01T22:52:42.000Z"
-      },
-      {
-        "title": "Several injured after truck explodes in New York",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2027-01-01T21:49:52.000Z"
-      },
-      {
-        "title": "French police investigate new year explosion that injured dozens",
-        "source": "Al Jazeera",
-        "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/french-police-investigate-new-year-explosion-that-injured-dozens?traffic_source=rss",
-        "country": "France",
-        "countryCode": "250",
-        "publishedAt": "2027-01-01T21:27:54.000Z"
+        "publishedAt": "2027-01-01T19:52:32.000Z"
       },
       {
         "title": "At least 72 dead in Indian Kashmir after Himalayan avalanche goes undetected for days",
@@ -213,38 +245,6 @@
         "country": null,
         "countryCode": null,
         "publishedAt": "2027-01-01T16:14:00.000Z"
-      },
-      {
-        "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss",
-        "country": "United States",
-        "countryCode": "840",
-        "publishedAt": "2027-01-01T15:21:46.000Z"
-      },
-      {
-        "title": "As war drags on, what are Russians' hopes and fears for 2027?",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/videos/cwj0092nq370o?at_medium=RSS&at_campaign=rss",
-        "country": "Russia",
-        "countryCode": "643",
-        "publishedAt": "2027-01-01T14:39:55.000Z"
-      },
-      {
-        "title": "Just how dangerous is the theft of Google’s most advanced AI models?",
-        "source": "France 24",
-        "url": "https://www.france24.com/en/technology/20270101-just-how-dangerous-is-the-theft-of-google-s-most-advanced-ai-models",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2027-01-01T14:33:31.000Z"
-      },
-      {
-        "title": "2026 in Review: The year's best sports moments",
-        "source": "France 24",
-        "url": "https://www.france24.com/en/tv-shows/sports/20270101-2026-in-review-the-year-s-best-sports-moments",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2027-01-01T12:46:27.000Z"
       }
     ],
     "tech": [
@@ -289,28 +289,28 @@
         "publishedAt": "2026-12-31T07:20:23.000Z"
       },
       {
+        "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+        "country": "Australia",
+        "countryCode": "036",
+        "publishedAt": "2026-12-31T01:52:39.000Z"
+      },
+      {
+        "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+        "country": "United States",
+        "countryCode": "840",
+        "publishedAt": "2026-12-30T18:02:06.000Z"
+      },
+      {
         "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
         "source": "BBC News",
         "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
         "country": null,
         "countryCode": null,
         "publishedAt": "2026-12-30T15:32:19.000Z"
-      },
-      {
-        "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-29T01:44:59.000Z"
-      },
-      {
-        "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
-        "country": "Singapore",
-        "countryCode": "702",
-        "publishedAt": "2026-12-28T03:37:58.000Z"
       },
       {
         "title": "Strange prehistoric squid was the chunkiest of its kind",
@@ -331,20 +331,44 @@
     ],
     "science": [
       {
-        "title": "Storm Eric brings snow and ice for parts of the UK",
+        "title": "Four new year wildlife walks in Lincolnshire",
         "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss",
-        "country": "United Kingdom",
-        "countryCode": "826",
-        "publishedAt": "2027-01-02T00:36:58.000Z"
+        "url": "https://www.bbc.co.uk/news/articles/cm36grrpd6l1o?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-02T07:25:34.000Z"
       },
       {
-        "title": "Why the world’s best coffee could taste worse in the future",
-        "source": "ScienceDaily",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
-        "country": "Ethiopia",
-        "countryCode": "231",
-        "publishedAt": "2027-01-01T14:09:49.000Z"
+        "title": "Turbulent times for farming and environment - but what's ahead?",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/news/articles/c6d011gn00njo?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-02T06:50:25.000Z"
+      },
+      {
+        "title": "APOD: 2027 January 2 – Galaxies in Space",
+        "source": "NASA",
+        "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-02T05:05:00.000Z"
+      },
+      {
+        "title": "Another solar eclipse? Five celestial highlights to look forward to in 2027",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/weather/articles/cj7520xvewpwo?at_medium=RSS&at_campaign=rss",
+        "country": null,
+        "countryCode": null,
+        "publishedAt": "2027-01-02T01:17:07.000Z"
+      },
+      {
+        "title": "Storm Eric brings New Year's Day snow and wind warnings for parts of UK",
+        "source": "BBC News",
+        "url": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+        "country": "United Kingdom",
+        "countryCode": "826",
+        "publishedAt": "2027-01-01T15:42:07.000Z"
       },
       {
         "title": "For the first time, scientists pinpoint two types of brain cells linked to depression",
@@ -353,38 +377,6 @@
         "country": null,
         "countryCode": null,
         "publishedAt": "2027-01-01T12:53:41.000Z"
-      },
-      {
-        "title": "Trust hopes to return wild beavers to county in 2027",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/articles/c6pv9ex78xe3o?at_medium=RSS&at_campaign=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2027-01-01T07:14:50.000Z"
-      },
-      {
-        "title": "Meteor shower to light up sky",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/news/videos/c64gnjx2v7n4o?at_medium=RSS&at_campaign=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2027-01-01T06:39:03.000Z"
-      },
-      {
-        "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
-        "source": "NASA",
-        "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2027-01-01T05:05:00.000Z"
-      },
-      {
-        "title": "BBC Inside Science",
-        "source": "BBC News",
-        "url": "https://www.bbc.co.uk/sounds/play/w3ct978t?at_medium=RSS&at_campaign=rss",
-        "country": null,
-        "countryCode": null,
-        "publishedAt": "2026-12-31T21:00:00.000Z"
       },
       {
         "title": "This mysterious “blind snake” has been hiding in plain sight for over 120 years",
@@ -401,6 +393,14 @@
         "country": null,
         "countryCode": null,
         "publishedAt": "2026-12-31T10:27:35.000Z"
+      },
+      {
+        "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+        "source": "ScienceDaily",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+        "country": "Australia",
+        "countryCode": "036",
+        "publishedAt": "2026-12-31T09:07:41.000Z"
       },
       {
         "title": "Counting Down to 2027: One",
@@ -500,7 +500,7 @@
       "name": "United States",
       "lat": 39.8,
       "lng": -98.6,
-      "count": 23
+      "count": 25
     },
     {
       "code": "364",
@@ -510,38 +510,17 @@
       "count": 4
     },
     {
-      "code": "826",
-      "name": "United Kingdom",
-      "lat": 54,
-      "lng": -2.5,
+      "code": "036",
+      "name": "Australia",
+      "lat": -25.3,
+      "lng": 133.8,
       "count": 2
     },
     {
-      "code": "376",
-      "name": "Israel",
-      "lat": 31,
-      "lng": 34.9,
-      "count": 1
-    },
-    {
-      "code": "804",
-      "name": "Ukraine",
-      "lat": 48.4,
-      "lng": 31.2,
-      "count": 1
-    },
-    {
-      "code": "180",
-      "name": "DR Congo",
-      "lat": -2.9,
-      "lng": 23.7,
-      "count": 1
-    },
-    {
-      "code": "887",
-      "name": "Yemen",
-      "lat": 15.6,
-      "lng": 47.6,
+      "code": "643",
+      "name": "Russia",
+      "lat": 61.5,
+      "lng": 105.3,
       "count": 1
     },
     {
@@ -559,6 +538,13 @@
       "count": 1
     },
     {
+      "code": "192",
+      "name": "Cuba",
+      "lat": 21.5,
+      "lng": -78.7,
+      "count": 1
+    },
+    {
       "code": "729",
       "name": "Sudan",
       "lat": 12.9,
@@ -566,10 +552,24 @@
       "count": 1
     },
     {
-      "code": "250",
-      "name": "France",
-      "lat": 46.6,
-      "lng": 2.5,
+      "code": "682",
+      "name": "Saudi Arabia",
+      "lat": 23.9,
+      "lng": 45.1,
+      "count": 1
+    },
+    {
+      "code": "112",
+      "name": "Belarus",
+      "lat": 53.7,
+      "lng": 27.9,
+      "count": 1
+    },
+    {
+      "code": "104",
+      "name": "Myanmar",
+      "lat": 21.9,
+      "lng": 96,
       "count": 1
     },
     {
@@ -580,24 +580,10 @@
       "count": 1
     },
     {
-      "code": "643",
-      "name": "Russia",
-      "lat": 61.5,
-      "lng": 105.3,
-      "count": 1
-    },
-    {
-      "code": "702",
-      "name": "Singapore",
-      "lat": 1.35,
-      "lng": 103.8,
-      "count": 1
-    },
-    {
-      "code": "231",
-      "name": "Ethiopia",
-      "lat": 9.1,
-      "lng": 40.5,
+      "code": "826",
+      "name": "United Kingdom",
+      "lat": 54,
+      "lng": -2.5,
       "count": 1
     },
     {
@@ -620,19 +606,19 @@
       "desk": "geopolitics",
       "threads": [
         {
+          "topic": "Iran",
+          "count": 20,
+          "note": "20 stories in the current Geopolitics pool mention Iran. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
           "topic": "United States",
+          "count": 15,
+          "note": "15 stories in the current Geopolitics pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
+        },
+        {
+          "topic": "Israel",
           "count": 14,
-          "note": "14 stories in the current Geopolitics pool mention United States. Watch for follow-up reporting and official statements over the next 7 days."
-        },
-        {
-          "topic": "Ukraine",
-          "count": 12,
-          "note": "12 stories in the current Geopolitics pool mention Ukraine. Watch for follow-up reporting and official statements over the next 7 days."
-        },
-        {
-          "topic": "Cuba",
-          "count": 9,
-          "note": "9 stories in the current Geopolitics pool mention Cuba. Watch for follow-up reporting and official statements over the next 7 days."
+          "note": "14 stories in the current Geopolitics pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -666,13 +652,13 @@
         },
         {
           "topic": "Iran",
-          "count": 20,
-          "note": "20 stories in the current World pool mention Iran. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 26,
+          "note": "26 stories in the current World pool mention Iran. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "Israel",
-          "count": 15,
-          "note": "15 stories in the current World pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 16,
+          "note": "16 stories in the current World pool mention Israel. Watch for follow-up reporting and official statements over the next 7 days."
         }
       ]
     },
@@ -706,8 +692,8 @@
         },
         {
           "topic": "space",
-          "count": 9,
-          "note": "9 stories in the current Science pool mention space. Watch for follow-up reporting and official statements over the next 7 days."
+          "count": 10,
+          "note": "10 stories in the current Science pool mention space. Watch for follow-up reporting and official statements over the next 7 days."
         },
         {
           "topic": "United Kingdom",
